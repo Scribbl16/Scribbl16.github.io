@@ -1,6 +1,6 @@
 ﻿[
     {
-        "card_name": "MW01 Ajani",
+        "card_name": "MW01 Ajani, Greymane",
         "number": 15,
         "shape": "planeswalker",
         "set": "BOG",
@@ -24,7 +24,7 @@
         "position": ""
     },
     {
-        "card_name": "MR01",
+        "card_name": "MR01 Chandra",
         "number": 138,
         "shape": "planeswalker",
         "set": "BOG",
@@ -32,7 +32,7 @@
         "position": ""
     },
     {
-        "card_name": "MG01 Garruk",
+        "card_name": "MG01 Garruk, Nightspeaker",
         "number": 179,
         "shape": "planeswalker",
         "set": "BOG",
@@ -104,7 +104,7 @@
         "position": ""
     },
     {
-        "card_name": "RR01 RG Countryside Crusher",
+        "card_name": "RR01 RG Rosheen",
         "number": 140,
         "shape": "normal",
         "set": "BOG",
@@ -184,7 +184,7 @@
         "position": ""
     },
     {
-        "card_name": "RR03 UR",
+        "card_name": "RR03 UR Spell",
         "number": 142,
         "shape": "normal",
         "set": "BOG",
@@ -200,7 +200,7 @@
         "position": ""
     },
     {
-        "card_name": "RW04 GW Embody",
+        "card_name": "RW04 Brigid",
         "number": 20,
         "shape": "normal",
         "set": "BOG",
@@ -208,7 +208,7 @@
         "position": ""
     },
     {
-        "card_name": "RU04 WU",
+        "card_name": "RU04 Glamerveil",
         "number": 61,
         "shape": "normal",
         "set": "BOG",
@@ -216,7 +216,7 @@
         "position": ""
     },
     {
-        "card_name": "RB04 Veesa",
+        "card_name": "RB04 Veesa, the Fierce",
         "number": 102,
         "shape": "normal",
         "set": "BOG",
@@ -240,7 +240,7 @@
         "position": ""
     },
     {
-        "card_name": "RW05 Jack Chierdagh",
+        "card_name": "RW05 Jack Chierdagh, Mistmeadow Hero",
         "number": 21,
         "shape": "normal",
         "set": "BOG",
@@ -248,7 +248,7 @@
         "position": ""
     },
     {
-        "card_name": "RU05 Iliona the Free",
+        "card_name": "RU05 Iliona, the Free",
         "number": 62,
         "shape": "normal",
         "set": "BOG",
@@ -256,7 +256,7 @@
         "position": ""
     },
     {
-        "card_name": "RB05 BB Legend",
+        "card_name": "RB05 Illulia of Nighthearth",
         "number": 103,
         "shape": "normal",
         "set": "BOG",
@@ -264,7 +264,7 @@
         "position": ""
     },
     {
-        "card_name": "RR05 RR Legend",
+        "card_name": "RR05 RR Auntie Grub",
         "number": 144,
         "shape": "normal",
         "set": "BOG",
@@ -360,7 +360,7 @@
         "position": ""
     },
     {
-        "card_name": "RW08 Embody Angel",
+        "card_name": "RW08 Embody Divinity",
         "number": 24,
         "shape": "normal",
         "set": "BOG",
@@ -440,7 +440,7 @@
         "position": ""
     },
     {
-        "card_name": "RW10 Medic's Malediction",
+        "card_name": "RW10 Archer's Charm",
         "number": 26,
         "shape": "normal",
         "set": "BOG",
@@ -1176,7 +1176,7 @@
         "position": ""
     },
     {
-        "card_name": "CB03 BR Cantrip",
+        "card_name": "CB03 BR Ashling's Catharsis",
         "number": 85,
         "shape": "normal",
         "set": "BOG",
@@ -1264,7 +1264,7 @@
         "position": ""
     },
     {
-        "card_name": "CR05 RG/RW Retrace",
+        "card_name": "CR05 Retrace Giant Footsteps",
         "number": 128,
         "shape": "normal",
         "set": "BOG",
@@ -1653,7 +1653,7 @@
     },
     "a->gold",
     {
-        "card_name": "RM01 Glamerveil",
+        "card_name": "RM01 Donal Alloway",
         "number": 217,
         "shape": "normal",
         "set": "BOG",
@@ -1661,7 +1661,7 @@
         "position": ""
     },
     {
-        "card_name": "RM02 Oona (Sauron's Ransom-like)",
+        "card_name": "RM02 Oona, the False",
         "number": 218,
         "shape": "normal",
         "set": "BOG",
@@ -1685,7 +1685,7 @@
         "position": ""
     },
     {
-        "card_name": "RM05 Donal Alloway",
+        "card_name": "RM05 First Vigilant Eidren",
         "number": 221,
         "shape": "normal",
         "set": "BOG",
@@ -1892,7 +1892,7 @@
         "position": ""
     },
     {
-        "card_name": "RM10 Generic",
+        "card_name": "RM10 Kiel",
         "number": 226,
         "shape": "normal",
         "set": "BOG",
@@ -1900,7 +1900,7 @@
         "position": ""
     },
     {
-        "card_name": "RM08 Endry the Fallen",
+        "card_name": "RM08 Endry, the Fallen",
         "number": 224,
         "shape": "normal",
         "set": "BOG",
@@ -2091,7 +2091,7 @@
         "position": ""
     },
     {
-        "card_name": "MM02 Ashling, the Betrayer",
+        "card_name": "MM02 Ashling, the Destroyer",
         "number": 207,
         "shape": "normal",
         "set": "BOG",
@@ -2170,7 +2170,7 @@
         "position": ""
     },
     {
-        "card_name": "MM07 Maralen",
+        "card_name": "MM07 Maralen, the Fair",
         "number": 212,
         "shape": "normal",
         "set": "BOG",
@@ -2226,7 +2226,7 @@
     },
     "a->colorless",
     {
-        "card_name": "RA02 Gravehate",
+        "card_name": "RA01",
         "number": 282,
         "shape": "normal",
         "set": "BOG",
@@ -2234,7 +2234,7 @@
         "position": ""
     },
     {
-        "card_name": "RA03 Sword of X and Y",
+        "card_name": "RA02 Cobbled Doll",
         "number": 283,
         "shape": "normal",
         "set": "BOG",
@@ -2242,7 +2242,7 @@
         "position": ""
     },
     {
-        "card_name": "RA04",
+        "card_name": "RA03 Brigid's Wingbow",
         "number": 284,
         "shape": "normal",
         "set": "BOG",
@@ -2250,7 +2250,7 @@
         "position": ""
     },
     {
-        "card_name": "RA05 Reaper King",
+        "card_name": "RA04 Crescent of Morningtide",
         "number": 285,
         "shape": "normal",
         "set": "BOG",
@@ -2258,7 +2258,7 @@
         "position": ""
     },
     {
-        "card_name": "Reaperling",
+        "card_name": "RA05 The Reaper Tyrant",
         "number": 286,
         "shape": "normal",
         "set": "BOG",
@@ -2266,7 +2266,7 @@
         "position": ""
     },
     {
-        "card_name": "UA01 Lurebound Ripper",
+        "card_name": "UA01 Lurebound Skulkin",
         "number": 287,
         "shape": "normal",
         "set": "BOG",
@@ -2274,7 +2274,7 @@
         "position": ""
     },
     {
-        "card_name": "UA02 Simulacrum",
+        "card_name": "UA02 Solemn Skulkin",
         "number": 288,
         "shape": "normal",
         "set": "BOG",
@@ -2282,7 +2282,7 @@
         "position": ""
     },
     {
-        "card_name": "UA03 Reaper",
+        "card_name": "UA03 Sunset Shepherd",
         "number": 289,
         "shape": "normal",
         "set": "BOG",
@@ -2298,7 +2298,7 @@
         "position": ""
     },
     {
-        "card_name": "UA05 Effigy",
+        "card_name": "UA05 Skulkin Effigy",
         "number": 291,
         "shape": "normal",
         "set": "BOG",
@@ -2338,7 +2338,7 @@
         "position": ""
     },
     {
-        "card_name": "UA10 Noncreature",
+        "card_name": "UA10 Skulkin Cairn",
         "number": 296,
         "shape": "normal",
         "set": "BOG",
@@ -2346,7 +2346,7 @@
         "position": ""
     },
     {
-        "card_name": "CA01 WWdread Scarecrow",
+        "card_name": "CA01 Dreadscythe Scarecrow",
         "number": 267,
         "shape": "normal",
         "set": "BOG",
@@ -2354,7 +2354,7 @@
         "position": ""
     },
     {
-        "card_name": "CA02 Dreadbane Scarecrow",
+        "card_name": "CA02 Banedread Scarecrow",
         "number": 268,
         "shape": "normal",
         "set": "BOG",
@@ -2362,7 +2362,7 @@
         "position": ""
     },
     {
-        "card_name": "CA03 Banetalon Scarecrow",
+        "card_name": "CA03 Talonbane Scarecrow",
         "number": 269,
         "shape": "normal",
         "set": "BOG",
@@ -2370,7 +2370,7 @@
         "position": ""
     },
     {
-        "card_name": "CA04 Talonraze Scarecrow",
+        "card_name": "CA04 Scorchtalon Scarecrow",
         "number": 270,
         "shape": "normal",
         "set": "BOG",
@@ -2378,7 +2378,7 @@
         "position": ""
     },
     {
-        "card_name": "CA05 RazeWW Scarecrow",
+        "card_name": "CA05 Scythescorch Scarecrow",
         "number": 271,
         "shape": "normal",
         "set": "BOG",
@@ -2386,7 +2386,7 @@
         "position": ""
     },
     {
-        "card_name": "CA06 GW/WB Fodder",
+        "card_name": "CA06 Sickle Stitcher",
         "number": 272,
         "shape": "normal",
         "set": "BOG",
@@ -2394,7 +2394,7 @@
         "position": ""
     },
     {
-        "card_name": "CA07 BR/WB Perilous",
+        "card_name": "CA07 Perilous Poppet",
         "number": 273,
         "shape": "normal",
         "set": "BOG",
@@ -2402,7 +2402,7 @@
         "position": ""
     },
     {
-        "card_name": "CA08 GW/WB/RW Sac",
+        "card_name": "CA08 Sunset Skulkin",
         "number": 274,
         "shape": "normal",
         "set": "BOG",
@@ -2410,7 +2410,7 @@
         "position": ""
     },
     {
-        "card_name": "CA09 UB/RG Filter",
+        "card_name": "CA09 Watcher in the Gloom",
         "number": 275,
         "shape": "normal",
         "set": "BOG",
@@ -2418,7 +2418,7 @@
         "position": ""
     },
     {
-        "card_name": "CA10 WU/BG Shrineguard",
+        "card_name": "CA10 Skulkin Shrineguard",
         "number": 276,
         "shape": "normal",
         "set": "BOG",
@@ -2434,7 +2434,7 @@
         "position": ""
     },
     {
-        "card_name": "CA12 Unstable Obelisk",
+        "card_name": "CA12 Graven Altar",
         "number": 278,
         "shape": "normal",
         "set": "BOG",
@@ -2458,7 +2458,7 @@
         "position": ""
     },
     {
-        "card_name": "CA15 Colossus",
+        "card_name": "CA15 Gnarled Colossus",
         "number": 281,
         "shape": "normal",
         "set": "BOG",
@@ -2748,7 +2748,7 @@
         "position": ""
     },
     {
-        "card_name": "UL07 Utility Land",
+        "card_name": "UL07 Cornfield of Ruin",
         "number": 325,
         "shape": "normal",
         "set": "BOG",

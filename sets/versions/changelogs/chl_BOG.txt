@@ -1,4 +1,560 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+RW04 Brigid added.
+RW05 Jack Chierdagh, Mistmeadow Hero added.
+RW08 Embody Divinity added.
+RW10 Archer's Charm added.
+MW01 Ajani, Greymane added.
+RU04 Glamerveil added.
+RU05 Iliona, the Free added.
+CB03 BR Ashling's Catharsis added.
+RB04 Veesa, the Fierce added.
+RB05 Illulia of Nighthearth added.
+CR05 Retrace Giant Footsteps added.
+RR01 RG Rosheen added.
+RR03 UR Spell added.
+RR05 RR Auntie Grub added.
+MR01 Chandra added.
+MG01 Garruk, Nightspeaker added.
+RM01 Donal Alloway added.
+RM02 Oona, the False added.
+RM05 First Vigilant Eidren added.
+RM08 Endry, the Fallen added.
+RM10 Kiel added.
+MM02 Ashling, the Destroyer added.
+MM07 Maralen, the Fair added.
+CA01 Dreadscythe Scarecrow added.
+CA02 Banedread Scarecrow added.
+CA03 Talonbane Scarecrow added.
+CA04 Scorchtalon Scarecrow added.
+CA05 Scythescorch Scarecrow added.
+CA06 Sickle Stitcher added.
+CA07 Perilous Poppet added.
+CA08 Sunset Skulkin added.
+CA09 Watcher in the Gloom added.
+CA10 Skulkin Shrineguard added.
+CA12 Graven Altar added.
+CA15 Gnarled Colossus added.
+UA01 Lurebound Skulkin added.
+UA02 Solemn Skulkin added.
+UA03 Sunset Shepherd added.
+UA05 Skulkin Effigy added.
+UA10 Skulkin Cairn added.
+RA01 added.
+RA02 Cobbled Doll added.
+RA03 Brigid's Wingbow added.
+RA04 Crescent of Morningtide added.
+RA05 The Reaper Tyrant added.
+UL07 Cornfield of Ruin added.
+
+RW04 GW Embody removed.
+RW05 Jack Chierdagh removed.
+RW08 Embody Angel removed.
+RW10 Medic's Malediction removed.
+MW01 Ajani removed.
+RU04 WU removed.
+RU05 Iliona the Free removed.
+CB03 BR Cantrip removed.
+RB04 Veesa removed.
+RB05 BB Legend removed.
+CR05 RG/RW Retrace removed.
+RR01 RG Countryside Crusher removed.
+RR03 UR removed.
+RR05 RR Legend removed.
+MR01 removed.
+MG01 Garruk removed.
+RM01 Glamerveil removed.
+RM02 Oona (Sauron's Ransom-like) removed.
+RM05 Donal Alloway removed.
+RM08 Endry the Fallen removed.
+RM10 Generic removed.
+MM02 Ashling, the Betrayer removed.
+MM07 Maralen removed.
+CA01 WWdread Scarecrow removed.
+CA02 Dreadbane Scarecrow removed.
+CA03 Banetalon Scarecrow removed.
+CA04 Talonraze Scarecrow removed.
+CA05 RazeWW Scarecrow removed.
+CA06 GW/WB Fodder removed.
+CA07 BR/WB Perilous removed.
+CA08 GW/WB/RW Sac removed.
+CA09 UB/RG Filter removed.
+CA10 WU/BG Shrineguard removed.
+CA12 Unstable Obelisk removed.
+CA15 Colossus removed.
+UA01 Lurebound Ripper removed.
+UA02 Simulacrum removed.
+UA03 Reaper removed.
+UA05 Effigy removed.
+UA10 Noncreature removed.
+Reaperling removed.
+RA02 Gravehate removed.
+RA03 Sword of X and Y removed.
+RA04 removed.
+RA05 Reaper King removed.
+UL07 Utility Land removed.
+
+CW01 WU/WB Embody Small
+type: Creature => Creature — Elemental
+
+CW02 WU/RW Revival Aura
+
+CW05 WB/GW Crats Reap
+type: Creature => Creature — Dwarf Scout
+
+CW06 RW/GW Reap Counter
+type: Creature => Creature — Kithkin
+
+CW07 WW Lifelink Beater
+type: Creature => Creature — Merfolk
+
+CW08 Fodder
+type: Creature => Creature — Kithkin
+
+CW10 Aura Removal
+
+CW11 WU Aura Trick
+
+CW14 Misc Noncreature
+
+UW03 WB Payoff Reap
+
+UW05 RW Payoff
+type: Creature => Creature — Dwarf
+
+UW06 RW Enabler Saga
+
+UW09 WW Payoff
+type: Creature => Creature — Kithkin Cleric
+
+UW10 WW Crib Swap
+
+UW12 Meek Potion
+
+UW13 Self-Scar Cycle
+
+UW14 Shrine
+
+UW15 Generic Kelpie
+
+RW02 WB Reap
+
+RW09 Sweeper
+
+MW02 Death's Door
+
+CU02 UB/GU Reap
+
+CU03 WU Big Embody
+type: Creature => Creature — Elemental
+
+CU04 UR/GU Swarm
+rules_text: Return up to one target nonland permanent to its owner's hand.
+Target player creates two 1/1 blue Insect creature tokens with flying. => Return up to one target nonland permanent to its owner's hand.
+Target player creates two 1/1 blue Faerie creature tokens with flying.
+
+CU06 GU/WU Small Embody
+type: Creature => Creature — Elemental
+
+CU07 UU
+type: Creature => Creature — Faerie Wizard
+
+CU08 Fodder
+type: Creature => Creature — Faerie Rogue
+
+CU10 Quench Potion
+
+CU12 WU Ghostly Aura
+
+CU13 Big Cycling Creature
+
+CU14 WU Sea Legs Aura
+
+UU02 UB Enabler
+
+UU03 UR Payoff
+
+UU06 GU Enabler
+type: Creature => Creature — Faerie Rogue
+
+UU07 WU Payoff Curiosity
+
+UU08 WU Enabler Embody
+type: Creature => Creature — Faerie Rogue
+
+UU09 UU Payoff
+
+UU10 UU Counter
+
+UU11 Spell Pierce
+
+UU12 Mirror Potion
+
+UU13 Self-Scar Cycle
+type: Creature — Merfolk Wizard => Creature — Merfolk Rogue
+
+UU15 Generic Morph Potion
+
+RU01 UB Diviner
+
+RU02 UR
+
+RU03 GU
+
+RU08 Glen Elendra Spy
+
+RU10
+
+MU02
+
+CB01 BR/BG Aura
+
+CB02 BR/WB
+type: Creature => Creature — Elemental
+
+CB04 BG/WB Small Embody
+type: Creature => Creature — Treefolk
+
+CB05 BG/UB Big Embody
+type: Creature => Creature — Elemental
+
+CB06 BG Ramp
+
+CB07 BB
+type: Creature => Creature — Goblin
+
+CB08 Fodder
+type: Creature — Frog => Creature — Goblin Shaman
+
+CB09 Edict Potion
+
+CB11 Reap Vulture
+
+CB12 Dead Weight
+
+CB13 Big Cycling Creature
+
+CB14 Big Removal
+
+UB02 BR Enabler Scar
+type: Creature => Creature — Elemental
+
+UB04 BG Enabler Embody
+
+UB06 WB Enabler
+
+UB07 UB Payoff
+type: Creature => Creature — Treefolk
+
+UB08 UB Enabler
+
+UB10 BB Draw
+rules_text: Surveil 2, then you draw two cards and you lose 2 life. [i](To surveil 2, look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)[/i] => Surveil 2, then you draw two cards and you lose 2 life.
+
+UB11 Meteor Potion
+
+UB13 Self-Scar Cycle
+
+RB01 BR Scar 1
+
+RB03 WB Reap
+
+RB07 Wave of Decay
+
+RB10 Scar 2
+
+MB01 Liliana
+special_text: [+1]: Return up to one target creature card from your graveyard to your hand.
+[-2]: Look at target player's hand. You may choose a nonland card from it. That player discards that card.
+[-3]: Search your library for exactly two cards. Put one into your graveyard, then shuffle and put the other on top. => [+1]: Return up to one target creature card from your graveyard to your hand.
+[-2]: Look at target player's hand. Choose a nonland card from it. That player discards that card.
+[-8]: Search your library for a card, then shuffle and put that card on top. Until end of turn, play with the top card of your library revealed, and you may play those cards without paying their mana costs.
+
+CR02 UR Gold Potion
+
+CR04 RW/UR
+
+CR06 UR/BR Fire Potion
+
+CR07 RR
+type: Creature => Creature — Giant
+
+CR08 Fodder
+type: Creature => Creature — Goblin Warrior
+
+CR09 Small Sweeper
+
+CR10 Ramp
+
+CR11 RG Embody
+type: Creature => Creature — Treefolk
+
+CR14 Big Removal
+
+UR02 RG Enabler
+type: Creature => Creature — Goblin Rogue
+
+UR07 BR Payoff
+
+UR08 BR Enabler Scar
+
+UR09 RR Payoff
+type: Creature => Creature — Goblin Warrior
+
+UR10 RR Slash
+
+UR11 Impulse Reap
+type: Creature => Creature — Faerie Wizard
+
+UR12 Blaze
+rules_text: Blaze deals X damage to any target.
+Flashback {2}{R}{R}, Exile X instant and/or sorcery cards with different names from your graveyard [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i] => Blaze deals X damage to any target.
+Flashback {2}{R}{R}, Exile X instant and/or sorcery cards with different names from your graveyard
+
+RR08 Embody Phoenix
+type: Creature — Phoenix => Creature — Elemental
+
+RR09 Browblight
+
+RR10 Vexing Rambler
+type: Creature => Creature — Goblin Shaman
+
+MR02
+
+CG01 RG Beater
+
+CG02 GW/BG Reap
+
+CG03 RG Cantrip
+
+CG06 BG/RG Animate Land
+
+CG07 GG
+type: Creature => Creature — Treefolk
+
+CG08 Fodder
+
+CG09 Saga Cycle
+
+CG10 Trick
+
+CG11 BG Ramp
+
+CG13 Big Cycling Creature
+
+CG14 Fight Aura
+
+UG01 GW Payoff
+
+UG02 GW Enabler Reap
+
+UG05 BG Payoff
+
+UG08 RG Enabler
+
+UG10 GG Bite
+
+UG11 Hunter's Potion
+
+UG12 Simplify
+
+RG01 GW Reap
+
+RG02 GU
+
+RG04 RG Flora Shaman
+
+RG05 Sapling, Colfenor's Weapon
+
+RG07 Summoning Potion
+
+RG10
+
+MG02
+
+CH01 Tempo Auras
+
+CH02 Top of Library
+
+CH03 Curses Aggro
+
+CH04 Lands in GY Aggro
+
+CH05 Abilities Midrange
+
+CH06 Sacrifice Midrange
+
+CH07 Land Auras/Ramp
+
+CH08 Saboteurs Tempo
+
+CH09 Big Spells Control
+
+CH10 Counters Midrange
+
+UM02 Enabler
+
+UM03 Payoff
+type: Creature => Creature — Faerie Scout
+
+UM04 Enabler
+
+UM06 Enabler
+
+UM08 Enabler
+
+UM10 Enabler
+
+UM11 Payoff
+type: Creature => Creature — Hag
+
+UM14 Enabler
+
+UM16 Enabler
+
+UM18 Enabler
+
+RM03 Generic
+
+RM04 Valleymaking
+
+RM06 Generic
+
+RM07 Generic
+
+RM09 Generic
+
+MM01 Sygg, Heir to Morningtide
+
+MM05 Warree Tarcha, Grand Augur
+
+MM06 Rhys
+
+MM08 Wort, Boggart Oracle
+
+CA13 Prophetic Prism
+
+CA14 Kunai
+
+UA07 Tome
+
+UA08 Reflecting Stone
+
+UA09 Trap
+
+CL01 Tranquil Cove
+rules_text: Tranquil Cove enters the battlefield tapped.
+When Tranquil Cove enters the battlefield, you gain 1 life.
+{T}: Add {W} or {U}. => Tranquil Cove enters tapped.
+When Tranquil Cove enters, you gain 1 life.
+{T}: Add {W} or {U}.
+
+CL02 Dismal Backwater
+rules_text: Dismal Backwater enters the battlefield tapped.
+When Dismal Backwater enters the battlefield, you gain 1 life.
+{T}: Add {U} or {B}. => Dismal Backwater enters tapped.
+When Dismal Backwater enters, you gain 1 life.
+{T}: Add {U} or {B}.
+
+CL03 Bloodfell Caves
+rules_text: Bloodfell Caves enters the battlefield tapped.
+When Bloodfell Caves enters the battlefield, you gain 1 life.
+{T}: Add {B} or {R}. => Bloodfell Caves enters tapped.
+When Bloodfell Caves enters, you gain 1 life.
+{T}: Add {B} or {R}.
+
+CL04 Rugged Highlands
+rules_text: Rugged Highlands enters the battlefield tapped.
+When Rugged Highlands enters the battlefield, you gain 1 life.
+{T}: Add {R} or {G}. => Rugged Highlands enters tapped.
+When Rugged Highlands enters, you gain 1 life.
+{T}: Add {R} or {G}.
+
+CL05 Blossoming Sands
+rules_text: Blossoming Sands enters the battlefield tapped.
+When Blossoming Sands enters the battlefield, you gain 1 life.
+{T}: Add {G} or {W}. => Blossoming Sands enters tapped.
+When Blossoming Sands enters, you gain 1 life.
+{T}: Add {G} or {W}.
+
+CL06 Scoured Barrens
+rules_text: Scoured Barrens enters the battlefield tapped.
+When Scoured Barrens enters the battlefield, you gain 1 life.
+{T}: Add {W} or {B}. => Scoured Barrens enters tapped.
+When Scoured Barrens enters, you gain 1 life.
+{T}: Add {W} or {B}.
+
+CL07 Jungle Hollow
+rules_text: Jungle Hollow enters the battlefield tapped.
+When Jungle Hollow enters the battlefield, you gain 1 life.
+{T}: Add {B} or {G}. => Jungle Hollow enters tapped.
+When Jungle Hollow enters, you gain 1 life.
+{T}: Add {B} or {G}.
+
+CL08 Thornwood Falls
+rules_text: Thornwood Falls enters the battlefield tapped.
+When Thornwood Falls enters the battlefield, you gain 1 life.
+{T}: Add {G} or {U}. => Thornwood Falls enters tapped.
+When Thornwood Falls enters, you gain 1 life.
+{T}: Add {G} or {U}.
+
+CL09 Swiftwater Cliffs
+rules_text: Swiftwater Cliffs enters the battlefield tapped.
+When Swiftwater Cliffs enters the battlefield, you gain 1 life.
+{T}: Add {U} or {R}. => Swiftwater Cliffs enters tapped.
+When Swiftwater Cliffs enters, you gain 1 life.
+{T}: Add {U} or {R}.
+
+CL10 Wind-Scarred Crag
+rules_text: Wind-Scarred Crag enters the battlefield tapped.
+When Wind-Scarred Crag enters the battlefield, you gain 1 life.
+{T}: Add {R} or {W}. => Wind-Scarred Crag enters tapped.
+When Wind-Scarred Crag enters, you gain 1 life.
+{T}: Add {R} or {W}.
+
+UL01 Niveous Path
+
+UL02 Cerulean Path
+
+UL03 Aphotic Path
+
+UL04 Crimson Path
+
+UL05 Viridescent Path
+
+UL06 Shimmering Path
+
+RL01 Mystic Gate
+
+RL02 Sunken Ruins
+
+RL03 Graven Cairns
+
+RL04 Fire-Lit Thicket
+
+RL05 Wooded Bastion
+
+RL06 Fetid Heath
+
+RL07 Twilight Mire
+
+RL08 Flooded Grove
+
+RL09 Cascade Bluffs
+
+RL10 Rugged Prairie
+
+RL11 Hideaway
+
+ML01 The Great Aurora
+rules_text: {T}: Add {C}.
+{1}, {Q}: Add one mana of any color. Activate this ability only once during each of your turns. [i]({Q} is the untap symbol.)[/i] => As The Great Aurora enters, choose a color.
+{T}: You lose 1 life.
+{Q}: Add one mana of the chosen color. Activate this ability only once during each of your turns. [i]({Q} is the untap symbol.)[/i]
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.
