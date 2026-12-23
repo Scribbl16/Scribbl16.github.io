@@ -1,867 +1,867 @@
 ﻿[
     {
-        "card_name": "MW01 Ajani, Greymane",
-        "number": 15,
+        "card_name": "Ajani Greymane",
+        "number": 1,
         "shape": "planeswalker",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "39"
     },
     {
-        "card_name": "MU01 Jace",
-        "number": 56,
-        "shape": "planeswalker",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "MB01 Liliana",
-        "number": 97,
-        "shape": "planeswalker",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "MR01 Chandra",
-        "number": 138,
-        "shape": "planeswalker",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "MG01 Garruk, Nightspeaker",
-        "number": 179,
-        "shape": "planeswalker",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "MW02 Death's Door",
-        "number": 16,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "MU02",
-        "number": 57,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "MB02 Boghex Grudge",
-        "number": 98,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "MR02",
-        "number": 139,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "MG02",
-        "number": 180,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RW01 WU Evershriek",
-        "number": 17,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RU01 UB Diviner",
+        "card_name": "Jace Beleaguered",
         "number": 58,
-        "shape": "normal",
+        "shape": "planeswalker",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "80"
     },
     {
-        "card_name": "RB01 BR Scar 1",
-        "number": 99,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RR01 RG Rosheen",
-        "number": 140,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RG01 GW Reap",
-        "number": 181,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RW02 WB Reap",
-        "number": 18,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RU02 UR",
-        "number": 59,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RB02 BG Embody 1",
-        "number": 100,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RR02 RW Saga",
-        "number": 141,
-        "shape": "saga",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RG02 GU",
-        "number": 182,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RW03 RW Saga",
-        "number": 19,
-        "shape": "saga",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RU03 GU",
-        "number": 60,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RB03 WB Reap",
-        "number": 101,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RR03 UR Spell",
-        "number": 142,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RG03 BG Embody",
-        "number": 183,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RW04 Brigid",
-        "number": 20,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RU04 Glamerveil",
-        "number": 61,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RB04 Veesa, the Fierce",
+        "card_name": "Liliana Unveiled",
         "number": 102,
-        "shape": "normal",
+        "shape": "planeswalker",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "122"
     },
     {
-        "card_name": "RR04 BR Scar Dragon",
-        "number": 143,
-        "shape": "normal",
+        "card_name": "Chandra Maligned",
+        "number": 127,
+        "shape": "planeswalker",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "164"
     },
     {
-        "card_name": "RG04 RG Flora Shaman",
-        "number": 184,
-        "shape": "normal",
+        "card_name": "Garruk Wildbreaker",
+        "number": 180,
+        "shape": "planeswalker",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "205"
     },
     {
-        "card_name": "RW05 Jack Chierdagh, Mistmeadow Hero",
-        "number": 21,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RU05 Iliona, the Free",
-        "number": 62,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RB05 Illulia of Nighthearth",
-        "number": 103,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RR05 RR Auntie Grub",
-        "number": 144,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RG05 Sapling, Colfenor's Weapon",
-        "number": 185,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RW06 Plainscycler",
+        "card_name": "MW02 Evoke",
         "number": 22,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "40"
     },
     {
-        "card_name": "RU06 Islandcycler",
+        "card_name": "MU02 Evoke",
+        "number": 61,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "81"
+    },
+    {
+        "card_name": "MB02 Evoke",
+        "number": 103,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "123"
+    },
+    {
+        "card_name": "MR02 Evoke",
+        "number": 139,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "163"
+    },
+    {
+        "card_name": "MG02 Evoke",
+        "number": 181,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "204"
+    },
+    {
+        "card_name": "Archer's Charm",
+        "number": 2,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "38"
+    },
+    {
+        "card_name": "Glen Elendra Spy",
+        "number": 56,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "77"
+    },
+    {
+        "card_name": "Bitterbloom Attendant",
+        "number": 85,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "112"
+    },
+    {
+        "card_name": "RR01 RG Rosheen",
+        "number": 142,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "153"
+    },
+    {
+        "card_name": "First Safewright Gryffid",
+        "number": 179,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "203"
+    },
+    {
+        "card_name": "Aspect of the Divinity",
+        "number": 3,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "36"
+    },
+    {
+        "card_name": "Iliona, the Free",
+        "number": 57,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "74"
+    },
+    {
+        "card_name": "Illulia of Nighthearth",
+        "number": 97,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "115"
+    },
+    {
+        "card_name": "RR02 Cremator Mimic",
+        "number": 143,
+        "shape": "saga",
+        "set": "BOG",
+        "rotated": false,
+        "position": "154"
+    },
+    {
+        "card_name": "RG01 Intervention",
+        "number": 182,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "194"
+    },
+    {
+        "card_name": "Jack Chierdagh, Mistmeadow Hero",
+        "number": 18,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "33"
+    },
+    {
+        "card_name": "RU01 UB Diviner",
         "number": 63,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "70"
     },
     {
-        "card_name": "RB06 Swampcycler",
+        "card_name": "The Mistmeadow Massacre",
         "number": 104,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "111"
     },
     {
-        "card_name": "RR06 Mountaincycler",
-        "number": 145,
+        "card_name": "RR03 Incendiary Blah",
+        "number": 144,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "155"
     },
     {
-        "card_name": "RG06 Forestcycler",
-        "number": 186,
+        "card_name": "RG02 GU Bear Umbra",
+        "number": 183,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "195"
     },
     {
-        "card_name": "RW07 Potion Cycle",
-        "number": 23,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RU07 Mind Potion",
-        "number": 64,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RB07 Wave of Decay",
-        "number": 105,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RR07 Potion Cycle",
-        "number": 146,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RG07 Summoning Potion",
-        "number": 187,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RW08 Embody Divinity",
+        "card_name": "RW01 WU Evershriek",
         "number": 24,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "29"
     },
     {
-        "card_name": "RU08 Glen Elendra Spy",
-        "number": 65,
+        "card_name": "RU02 Oona's Epiphany",
+        "number": 64,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "71"
     },
     {
-        "card_name": "RB08 Saga Creature",
+        "card_name": "RB03 WB Reap",
         "number": 106,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "113"
     },
     {
-        "card_name": "RR08 Embody Phoenix",
-        "number": 147,
+        "card_name": "RR04 BR Scar Dragon",
+        "number": 145,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "156"
     },
     {
-        "card_name": "RG08 Bear Umbra",
-        "number": 188,
+        "card_name": "RG03 BG Embody",
+        "number": 184,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "196"
     },
     {
-        "card_name": "RW09 Sweeper",
+        "card_name": "RW02 Death's Door",
         "number": 25,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "30"
     },
     {
-        "card_name": "RU09 Saga Creature",
-        "number": 66,
+        "card_name": "RU03 Copy",
+        "number": 65,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "72"
     },
     {
-        "card_name": "RB09 Embody 2",
+        "card_name": "RB06 Swampcycler",
         "number": 107,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "116"
     },
     {
-        "card_name": "RR09 Browblight",
-        "number": 148,
+        "card_name": "RR05 RR Auntie Grub",
+        "number": 146,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "157"
     },
     {
-        "card_name": "RG09 Saga Creature",
-        "number": 189,
+        "card_name": "RG04 RG Payoff",
+        "number": 185,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "197"
     },
     {
-        "card_name": "RW10 Archer's Charm",
+        "card_name": "RW03 Just Mimic",
         "number": 26,
+        "shape": "saga",
+        "set": "BOG",
+        "rotated": false,
+        "position": "31"
+    },
+    {
+        "card_name": "RU04 Glamerveil",
+        "number": 66,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "73"
     },
     {
-        "card_name": "RU10",
-        "number": 67,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RB10 Scar 2",
+        "card_name": "RB07 Zombify Potion",
         "number": 108,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "117"
     },
     {
-        "card_name": "RR10 Vexing Rambler",
-        "number": 149,
+        "card_name": "RR06 Mountaincycler",
+        "number": 147,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "158"
     },
     {
-        "card_name": "RG10",
-        "number": 190,
+        "card_name": "RG05 Sapling, Colfenor's Weapon",
+        "number": 186,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "198"
     },
     {
-        "card_name": "UW01 WU Payoff",
+        "card_name": "RW04 Brigid",
         "number": 27,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "32"
     },
     {
-        "card_name": "UU01 UB Payoff",
-        "number": 68,
+        "card_name": "RU06 Islandcycler",
+        "number": 67,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "75"
     },
     {
-        "card_name": "UB01 BR Payoff",
+        "card_name": "RB08 Plague Mimic",
         "number": 109,
+        "shape": "saga",
+        "set": "BOG",
+        "rotated": false,
+        "position": "118"
+    },
+    {
+        "card_name": "RR07 Wish Potion",
+        "number": 148,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "159"
     },
     {
-        "card_name": "UR01 RG Payoff",
-        "number": 150,
+        "card_name": "RG06 Forestcycler",
+        "number": 187,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "199"
     },
     {
-        "card_name": "UG01 GW Payoff",
-        "number": 191,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UW02 WU Enabler Aura",
+        "card_name": "RW06 Plainscycler",
         "number": 28,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "34"
     },
     {
-        "card_name": "UU02 UB Enabler",
-        "number": 69,
+        "card_name": "RU07 Spring Potion",
+        "number": 68,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "76"
     },
     {
-        "card_name": "UB02 BR Enabler Scar",
+        "card_name": "RB09 Macabre Prowler",
         "number": 110,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "119"
     },
     {
-        "card_name": "UR02 RG Enabler",
-        "number": 151,
+        "card_name": "RR08 Skybreaker Spawn",
+        "number": 149,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "160"
     },
     {
-        "card_name": "UG02 GW Enabler Reap",
-        "number": 192,
+        "card_name": "RG07 Summoning Potion",
+        "number": 188,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "200"
     },
     {
-        "card_name": "UW03 WB Payoff Reap",
+        "card_name": "RW07 Idyllic Potion",
         "number": 29,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "35"
     },
     {
-        "card_name": "UU03 UR Payoff",
-        "number": 70,
-        "shape": "normal",
+        "card_name": "RU09 Purgatory Mimic",
+        "number": 69,
+        "shape": "saga",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "78"
     },
     {
-        "card_name": "UB03 BG Payoff",
+        "card_name": "RB10 Profane Commander",
         "number": 111,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "120"
     },
     {
-        "card_name": "UR03 RW Payoff",
-        "number": 152,
+        "card_name": "RR09 Browblight",
+        "number": 150,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "161"
     },
     {
-        "card_name": "UG03 GU Payoff",
-        "number": 193,
+        "card_name": "RG08 Great Good",
+        "number": 189,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "201"
     },
     {
-        "card_name": "UW04 WB Enabler Embody",
+        "card_name": "RW09 Sweeper",
         "number": 30,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "37"
     },
     {
-        "card_name": "UU04 UR Enabler",
-        "number": 71,
+        "card_name": "RU10 Wryget",
+        "number": 70,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "79"
     },
     {
-        "card_name": "UB04 BG Enabler Embody",
+        "card_name": "RB11 Sisterhood's End",
         "number": 112,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "121"
     },
     {
-        "card_name": "UR04 RW Enabler Saga",
-        "number": 153,
+        "card_name": "Vexing Rambler",
+        "number": 165,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "162"
+    },
+    {
+        "card_name": "Shifting Mimic",
+        "number": 191,
         "shape": "saga",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "202"
     },
     {
-        "card_name": "UG04 GU Enabler",
+        "card_name": "Cradle Swap",
+        "number": 5,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "23"
+    },
+    {
+        "card_name": "Cayr Ulios Liege",
+        "number": 43,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "63"
+    },
+    {
+        "card_name": "Veesa, the Fierce",
+        "number": 124,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "114"
+    },
+    {
+        "card_name": "Bloodwort Bandit",
+        "number": 125,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "139"
+    },
+    {
+        "card_name": "Siphon Magic",
+        "number": 192,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "190"
+    },
+    {
+        "card_name": "Harvest Ghoul",
+        "number": 17,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "16"
+    },
+    {
+        "card_name": "Clique Fracture",
+        "number": 45,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "64"
+    },
+    {
+        "card_name": "Auspicious Alliance",
+        "number": 84,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "105"
+    },
+    {
+        "card_name": "Sureshot Marauders",
+        "number": 151,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "144"
+    },
+    {
+        "card_name": "UG01 GW Payoff",
+        "number": 193,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "179"
+    },
+    {
+        "card_name": "Mistmeadow Deserter",
+        "number": 20,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "26"
+    },
+    {
+        "card_name": "Faesnatcher Urchin",
+        "number": 54,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "57"
+    },
+    {
+        "card_name": "Gwyllion Gathering",
+        "number": 95,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "101"
+    },
+    {
+        "card_name": "Tattermunge Liege",
+        "number": 152,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "146"
+    },
+    {
+        "card_name": "UG02 GW Enabler Reap",
         "number": 194,
-        "shape": "saga",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UW05 RW Payoff",
-        "number": 31,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "180"
     },
     {
-        "card_name": "UU05 Loathsome Mimic",
-        "number": 72,
-        "shape": "saga",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UB05 WB Payoff",
-        "number": 113,
+        "card_name": "Mistmeadow Liege",
+        "number": 21,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "22"
     },
     {
-        "card_name": "UR05 UR Payoff Fodder",
-        "number": 154,
+        "card_name": "Maralen's Messenger",
+        "number": 59,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "60"
     },
     {
-        "card_name": "UG05 BG Payoff",
+        "card_name": "Insurrection of the Fae",
+        "number": 99,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "103"
+    },
+    {
+        "card_name": "UR01 RG Payoff",
+        "number": 153,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "138"
+    },
+    {
+        "card_name": "UG03 GU Payoff",
         "number": 195,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "181"
     },
     {
-        "card_name": "UW06 RW Enabler Saga",
-        "number": 32,
+        "card_name": "Revelrous Mimic",
+        "number": 23,
         "shape": "saga",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "19"
     },
     {
-        "card_name": "UU06 GU Enabler",
+        "card_name": "Spell Pierce",
+        "number": 71,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "65"
+    },
+    {
+        "card_name": "Kinship Pruner",
+        "number": 100,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "102"
+    },
+    {
+        "card_name": "UR03 RW Payoff",
+        "number": 154,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "140"
+    },
+    {
+        "card_name": "UG04 GU Enabler",
+        "number": 196,
+        "shape": "saga",
+        "set": "BOG",
+        "rotated": false,
+        "position": "182"
+    },
+    {
+        "card_name": "UW01 WU Payoff",
+        "number": 32,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "14"
+    },
+    {
+        "card_name": "UU01 UB Payoff",
         "number": 73,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "55"
     },
     {
-        "card_name": "UB06 WB Enabler",
-        "number": 114,
+        "card_name": "Rapacious Ghastbark",
+        "number": 105,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "98"
     },
     {
-        "card_name": "UR06 UR Enabler Recall Potion",
+        "card_name": "UR04 RW Enabler Saga",
         "number": 155,
-        "shape": "normal",
+        "shape": "saga",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "141"
     },
     {
-        "card_name": "UG06 BG Enabler Embody",
-        "number": 196,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UW07 GW Payoff",
-        "number": 33,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UU07 WU Payoff Curiosity",
-        "number": 74,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UB07 UB Payoff",
-        "number": 115,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UR07 BR Payoff",
-        "number": 156,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UG07 RG Payoff",
+        "card_name": "UG05 BG Payoff",
         "number": 197,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "183"
     },
     {
-        "card_name": "UW08 GW Enabler",
-        "number": 34,
+        "card_name": "UW02 WU Enabler Aura",
+        "number": 33,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "15"
     },
     {
-        "card_name": "UU08 WU Enabler Embody",
-        "number": 75,
+        "card_name": "UU02 UB Enabler",
+        "number": 74,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "56"
     },
     {
-        "card_name": "UB08 UB Enabler",
-        "number": 116,
+        "card_name": "Tattermunge Deserter",
+        "number": 114,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "108"
     },
     {
-        "card_name": "UR08 BR Enabler Scar",
-        "number": 157,
+        "card_name": "UR05 UR Payoff Fodder",
+        "number": 156,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "142"
     },
     {
-        "card_name": "UG08 RG Enabler",
+        "card_name": "UG06 BG Enabler Embody",
         "number": 198,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "184"
     },
     {
-        "card_name": "UW09 WW Payoff",
-        "number": 35,
+        "card_name": "UW04 WB Enabler Embody",
+        "number": 34,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "17"
     },
     {
-        "card_name": "UU09 UU Payoff",
-        "number": 76,
+        "card_name": "UU04 Selkie Summoning",
+        "number": 75,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "58"
     },
     {
-        "card_name": "UB09 BB Payoff",
-        "number": 117,
+        "card_name": "UB01 BR Payoff",
+        "number": 115,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "96"
     },
     {
-        "card_name": "UR09 RR Payoff",
-        "number": 158,
+        "card_name": "UR06 UR Enabler Recall Potion",
+        "number": 157,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "143"
     },
     {
-        "card_name": "UG09 GG Payoff",
+        "card_name": "UG07 RG Payoff",
         "number": 199,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "185"
     },
     {
-        "card_name": "UW10 WW Crib Swap",
+        "card_name": "UW05 RW Payoff",
+        "number": 35,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "18"
+    },
+    {
+        "card_name": "UU05 Loathsome Mimic",
+        "number": 76,
+        "shape": "saga",
+        "set": "BOG",
+        "rotated": false,
+        "position": "59"
+    },
+    {
+        "card_name": "UB02 BR Enabler Scar",
+        "number": 116,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "97"
+    },
+    {
+        "card_name": "UR08 BR Enabler Scar",
+        "number": 158,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "145"
+    },
+    {
+        "card_name": "UG08 RG Enabler",
+        "number": 200,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "186"
+    },
+    {
+        "card_name": "UW07 GW Payoff",
         "number": 36,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "20"
     },
     {
-        "card_name": "UU10 UU Counter",
+        "card_name": "UU07 WU Payoff Curiosity",
         "number": 77,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "61"
     },
     {
-        "card_name": "UB10 BB Draw",
-        "number": 118,
+        "card_name": "UB04 BG Enabler Embody",
+        "number": 117,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "99"
     },
     {
         "card_name": "UR10 RR Slash",
@@ -869,39 +869,39 @@
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "147"
     },
     {
-        "card_name": "UG10 GG Bite",
-        "number": 200,
+        "card_name": "UG09 GG Payoff",
+        "number": 201,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "187"
     },
     {
-        "card_name": "UW11 Flicker Reap",
+        "card_name": "UW08 GW Enabler",
         "number": 37,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "21"
     },
     {
-        "card_name": "UU11 Spell Pierce",
+        "card_name": "UU08 Embody",
         "number": 78,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "62"
     },
     {
-        "card_name": "UB11 Meteor Potion",
-        "number": 119,
+        "card_name": "UB05 WB Payoff",
+        "number": 118,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "100"
     },
     {
         "card_name": "UR11 Impulse Reap",
@@ -909,23 +909,23 @@
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "148"
     },
     {
-        "card_name": "UG11 Hunter's Potion",
-        "number": 201,
+        "card_name": "UG10 GG Bite",
+        "number": 202,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "188"
     },
     {
-        "card_name": "UW12 Meek Potion",
+        "card_name": "UW11 Flicker Reap",
         "number": 38,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "24"
     },
     {
         "card_name": "UU12 Mirror Potion",
@@ -933,15 +933,15 @@
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "66"
     },
     {
-        "card_name": "UB12 Weirding Mimic",
-        "number": 120,
-        "shape": "saga",
+        "card_name": "UB09 BB Payoff",
+        "number": 119,
+        "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "104"
     },
     {
         "card_name": "UR12 Blaze",
@@ -949,39 +949,39 @@
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "149"
     },
     {
-        "card_name": "UG12 Simplify",
-        "number": 202,
+        "card_name": "UG11 Hunter's Potion",
+        "number": 203,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "189"
     },
     {
-        "card_name": "UW13 Self-Scar Cycle",
+        "card_name": "UW12 Meek Potion",
         "number": 39,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "25"
     },
     {
-        "card_name": "UU13 Self-Scar Cycle",
+        "card_name": "UU14 Shrine",
         "number": 80,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "68"
     },
     {
-        "card_name": "UB13 Self-Scar Cycle",
-        "number": 121,
+        "card_name": "UB11 Meteor Potion",
+        "number": 120,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "106"
     },
     {
         "card_name": "UR13 Self-Scar Cycle",
@@ -989,47 +989,7 @@
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UG13 Self-Scar Cycle",
-        "number": 203,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UW14 Shrine",
-        "number": 40,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UU14 Shrine",
-        "number": 81,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UB14 Shrine",
-        "number": 122,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UR14 Shrine",
-        "number": 163,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
+        "position": "150"
     },
     {
         "card_name": "UG14 Shrine",
@@ -1037,7 +997,47 @@
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "192"
+    },
+    {
+        "card_name": "UW14 Shrine",
+        "number": 40,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "27"
+    },
+    {
+        "card_name": "UU15 Removal",
+        "number": 81,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "69"
+    },
+    {
+        "card_name": "UB12 Weirding Mimic",
+        "number": 121,
+        "shape": "saga",
+        "set": "BOG",
+        "rotated": false,
+        "position": "107"
+    },
+    {
+        "card_name": "UR14 Shrine",
+        "number": 163,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "151"
+    },
+    {
+        "card_name": "UG15 Woodfall Blah",
+        "number": 205,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "193"
     },
     {
         "card_name": "UW15 Generic Kelpie",
@@ -1045,23 +1045,23 @@
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "28"
     },
     {
-        "card_name": "UU15 Generic Morph Potion",
+        "card_name": "Wanderbrine Deserter",
         "number": 82,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "67"
     },
     {
-        "card_name": "UB15 Generic",
-        "number": 123,
+        "card_name": "UB14 Shrine",
+        "number": 122,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "109"
     },
     {
         "card_name": "UR15 Generic Embody",
@@ -1069,479 +1069,359 @@
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "152"
     },
     {
-        "card_name": "UG15 Generic Embody",
-        "number": 205,
+        "card_name": "Wilt Leaf Deserter",
+        "number": 206,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "191"
     },
     {
-        "card_name": "CW01 WU/WB Embody Small",
-        "number": 1,
+        "card_name": "Cautionary Merrow",
+        "number": 4,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "6"
     },
     {
-        "card_name": "CU01 UR Polymorph",
+        "card_name": "Cautionary Faerie",
         "number": 42,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "47"
     },
     {
-        "card_name": "CB01 BR/BG Aura",
-        "number": 83,
+        "card_name": "UB15 Generic",
+        "number": 123,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "110"
     },
     {
-        "card_name": "CR01 RG/RW Saga Cycle",
-        "number": 124,
-        "shape": "saga",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CG01 RG Beater",
-        "number": 165,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CW02 WU/RW Revival Aura",
-        "number": 2,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CU02 UB/GU Reap",
-        "number": 43,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CB02 BR/WB",
-        "number": 84,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CR02 UR Gold Potion",
-        "number": 125,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CG02 GW/BG Reap",
-        "number": 166,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CW03 WU/GW Embody Medium",
-        "number": 3,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CU03 WU Big Embody",
-        "number": 44,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CB03 BR Ashling's Catharsis",
-        "number": 85,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CR03 RG/BR Small Embody",
+        "card_name": "Cautionary Brute",
         "number": 126,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "130"
     },
     {
-        "card_name": "CG03 RG Cantrip",
-        "number": 167,
+        "card_name": "Cautionary Oak",
+        "number": 166,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "171"
     },
     {
-        "card_name": "CW04 WB/RW Saga Cycle",
-        "number": 4,
-        "shape": "saga",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CU04 UR/GU Swarm",
-        "number": 45,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CB04 BG/WB Small Embody",
-        "number": 86,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CR04 RW/UR",
-        "number": 127,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CG04 GU/BG Big Embody",
-        "number": 168,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CW05 WB/GW Crats Reap",
-        "number": 5,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CU05 UB/UR Spell Dork",
-        "number": 46,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CB05 BG/UB Big Embody",
-        "number": 87,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CR05 Retrace Giant Footsteps",
-        "number": 128,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CG05 GU/RG Medium Embody",
-        "number": 169,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CW06 RW/GW Reap Counter",
+        "card_name": "CW01 WU/WB Embody Small",
         "number": 6,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "0"
     },
     {
-        "card_name": "CU06 GU/WU Small Embody",
-        "number": 47,
+        "card_name": "Cipher Clique",
+        "number": 44,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "53"
     },
     {
-        "card_name": "CB06 BG Ramp",
-        "number": 88,
+        "card_name": "Ashling's Catharsis",
+        "number": 83,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "84"
     },
     {
-        "card_name": "CR06 UR/BR Fire Potion",
-        "number": 129,
+        "card_name": "Consumed Ancient",
+        "number": 128,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "134"
     },
     {
-        "card_name": "CG06 BG/RG Animate Land",
-        "number": 170,
-        "shape": "normal",
+        "card_name": "Cayr Ulios Mimic",
+        "number": 167,
+        "shape": "saga",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "173"
     },
     {
-        "card_name": "CW07 WW Lifelink Beater",
+        "card_name": "CW02 WU/RW Revival Aura",
         "number": 7,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "1"
     },
     {
-        "card_name": "CU07 UU",
-        "number": 48,
+        "card_name": "CU01 UR Polymorph",
+        "number": 46,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "41"
     },
     {
-        "card_name": "CB07 BB",
-        "number": 89,
+        "card_name": "Cautionary Boggart",
+        "number": 86,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "88"
     },
     {
-        "card_name": "CR07 RR",
-        "number": 130,
+        "card_name": "CR01 RG/RW Saga Cycle",
+        "number": 129,
+        "shape": "saga",
+        "set": "BOG",
+        "rotated": false,
+        "position": "124"
+    },
+    {
+        "card_name": "CG01 RG Beater",
+        "number": 168,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "165"
     },
     {
-        "card_name": "CG07 GG",
-        "number": 171,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CW08 Fodder",
+        "card_name": "CW03 WU/GW Embody Medium",
         "number": 8,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "2"
     },
     {
-        "card_name": "CU08 Fodder",
-        "number": 49,
+        "card_name": "CU03 WU Big Embody",
+        "number": 47,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "43"
     },
     {
-        "card_name": "CB08 Fodder",
-        "number": 90,
+        "card_name": "CB02 BR/WB",
+        "number": 87,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "83"
     },
     {
-        "card_name": "CR08 Fodder",
+        "card_name": "CR02 UR Gold Potion",
+        "number": 130,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "125"
+    },
+    {
+        "card_name": "CG02 GW/BG Reap",
+        "number": 169,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "166"
+    },
+    {
+        "card_name": "CW04 Mistmeadow Mimic",
+        "number": 9,
+        "shape": "saga",
+        "set": "BOG",
+        "rotated": false,
+        "position": "3"
+    },
+    {
+        "card_name": "CU06 GU/WU Small Embody",
+        "number": 48,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "46"
+    },
+    {
+        "card_name": "CB05 BG/UB Big Embody",
+        "number": 88,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "86"
+    },
+    {
+        "card_name": "CR03 RG/BR Small Embody",
         "number": 131,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "126"
     },
     {
-        "card_name": "CG08 Fodder",
-        "number": 172,
+        "card_name": "CG04 GU/BG Big Embody",
+        "number": 170,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "168"
     },
     {
-        "card_name": "CW09 Smite Potion",
-        "number": 9,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CU09 Saga Cycle",
-        "number": 50,
-        "shape": "saga",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CB09 Edict Potion",
-        "number": 91,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CR09 Small Sweeper",
-        "number": 132,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CG09 Saga Cycle",
-        "number": 173,
-        "shape": "saga",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CW10 Aura Removal",
+        "card_name": "CW05 WB/GW Crats Reap",
         "number": 10,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "4"
     },
     {
-        "card_name": "CU10 Quench Potion",
-        "number": 51,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CB10 Saga Cycle",
-        "number": 92,
+        "card_name": "CU09 Glen Elendra Mimic",
+        "number": 49,
         "shape": "saga",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "49"
     },
     {
-        "card_name": "CR10 Ramp",
-        "number": 133,
+        "card_name": "CB06 BG Ramp",
+        "number": 89,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "87"
     },
     {
-        "card_name": "CG10 Trick",
-        "number": 174,
+        "card_name": "CR04 RW/UR",
+        "number": 132,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "127"
     },
     {
-        "card_name": "CW11 WU Aura Trick",
+        "card_name": "CG05 GU/RG Medium Embody",
+        "number": 171,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "169"
+    },
+    {
+        "card_name": "CW09 Smite Potion",
         "number": 11,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "8"
+    },
+    {
+        "card_name": "CU10 Quench Potion",
+        "number": 50,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "50"
+    },
+    {
+        "card_name": "CB09 Edict Potion",
+        "number": 90,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "90"
+    },
+    {
+        "card_name": "CR06 UR/BR Fire Potion",
+        "number": 133,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "129"
+    },
+    {
+        "card_name": "CG06 BG/RG Animate Land",
+        "number": 172,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "170"
+    },
+    {
+        "card_name": "CW11 Alloway's Aid",
+        "number": 12,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "10"
     },
     {
         "card_name": "CU11 Ice Potion",
-        "number": 52,
+        "number": 51,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "51"
     },
     {
-        "card_name": "CB11 Reap Vulture",
-        "number": 93,
-        "shape": "normal",
+        "card_name": "CB10 Saga Cycle",
+        "number": 91,
+        "shape": "saga",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "91"
     },
     {
-        "card_name": "CR11 RG Embody",
+        "card_name": "CR10 Ramp",
         "number": 134,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "133"
     },
     {
-        "card_name": "CG11 BG Ramp",
-        "number": 175,
+        "card_name": "CG08 Fodder",
+        "number": 173,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "172"
     },
     {
         "card_name": "CW12 Big Saga Creature",
-        "number": 12,
+        "number": 13,
         "shape": "saga",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "11"
     },
     {
-        "card_name": "CU12 WU Ghostly Aura",
-        "number": 53,
+        "card_name": "CU12 Wryget's Shapewater",
+        "number": 52,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "52"
     },
     {
         "card_name": "CB12 Dead Weight",
-        "number": 94,
+        "number": 92,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "93"
     },
     {
         "card_name": "CR12 RW Saga",
@@ -1549,39 +1429,39 @@
         "shape": "saga",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "135"
     },
     {
-        "card_name": "CG12 Fighter",
-        "number": 176,
+        "card_name": "CG10 Trick",
+        "number": 174,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "174"
     },
     {
         "card_name": "CW13 Big Cycling Creature",
-        "number": 13,
+        "number": 14,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "12"
     },
     {
-        "card_name": "CU13 Big Cycling Creature",
-        "number": 54,
+        "card_name": "CU14 WU Sea Legs Aura",
+        "number": 53,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "54"
     },
     {
-        "card_name": "CB13 Big Cycling Creature",
-        "number": 95,
+        "card_name": "CB14 Big Removal",
+        "number": 93,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "95"
     },
     {
         "card_name": "CR13 Big Cycling Creature",
@@ -1589,39 +1469,39 @@
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "136"
     },
     {
-        "card_name": "CG13 Big Cycling Creature",
-        "number": 177,
+        "card_name": "CG11 BG Ramp",
+        "number": 175,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "175"
     },
     {
         "card_name": "CW14 Misc Noncreature",
-        "number": 14,
+        "number": 15,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "13"
     },
     {
-        "card_name": "CU14 WU Sea Legs Aura",
+        "card_name": "Glen Elendra Pouncer",
         "number": 55,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "42"
     },
     {
-        "card_name": "CB14 Big Removal",
-        "number": 96,
+        "card_name": "Creakwood Vultures",
+        "number": 94,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "92"
     },
     {
         "card_name": "CR14 Big Removal",
@@ -1629,15 +1509,155 @@
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "137"
+    },
+    {
+        "card_name": "CG12 Fighter",
+        "number": 176,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "176"
+    },
+    {
+        "card_name": "Hapless Apothecary",
+        "number": 16,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "7"
+    },
+    {
+        "card_name": "Meanders Visionary",
+        "number": 60,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "45"
+    },
+    {
+        "card_name": "Hollowborn Abomination",
+        "number": 96,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "94"
+    },
+    {
+        "card_name": "Kindled Raider",
+        "number": 138,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "131"
     },
     {
         "card_name": "CG14 Fight Aura",
+        "number": 177,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "178"
+    },
+    {
+        "card_name": "Kinscaer Shepherd",
+        "number": 19,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "5"
+    },
+    {
+        "card_name": "Pinprick Agent",
+        "number": 62,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "48"
+    },
+    {
+        "card_name": "Insatiable Oak",
+        "number": 98,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "85"
+    },
+    {
+        "card_name": "Rain of Embers",
+        "number": 140,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "132"
+    },
+    {
+        "card_name": "Duskdale Matriarch",
         "number": 178,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "177"
+    },
+    {
+        "card_name": "Skulkin Grasp",
+        "number": 31,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "9"
+    },
+    {
+        "card_name": "Timely Distraction",
+        "number": 72,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "44"
+    },
+    {
+        "card_name": "Korrigan Grounds",
+        "number": 101,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "82"
+    },
+    {
+        "card_name": "Retrace Giant Footsteps",
+        "number": 141,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "128"
+    },
+    {
+        "card_name": "Safewright Watch",
+        "number": 190,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "167"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Scuzzback Pathfinder",
+        "number": 113,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "89"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
     },
     {
         "card_name": "er"
@@ -1653,204 +1673,224 @@
     },
     "a->gold",
     {
-        "card_name": "RM01 Donal Alloway",
-        "number": 217,
+        "card_name": "Donal Alloway, Kinscaer Cenn",
+        "number": 212,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "246"
     },
     {
-        "card_name": "RM02 Oona, the False",
-        "number": 218,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RM03 Generic",
+        "card_name": "Oona, the False",
         "number": 219,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "256"
     },
     {
-        "card_name": "RM04 Valleymaking",
-        "number": 220,
+        "card_name": "RM03 Generic",
+        "number": 223,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "248"
     },
     {
-        "card_name": "RM05 First Vigilant Eidren",
-        "number": 221,
+        "card_name": "Valleymaking",
+        "number": 246,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "249"
     },
     {
-        "card_name": "RH01 Generic",
-        "number": 257,
+        "card_name": "First Vigilant Eidren",
+        "number": 214,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "250"
     },
     {
-        "card_name": "RH02 Generic",
-        "number": 258,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RH03 Generic",
+        "card_name": "Invocation of Awe",
         "number": 259,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "216"
     },
     {
-        "card_name": "RH04 Generic",
+        "card_name": "Oona's Ultimatum",
+        "number": 220,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "247"
+    },
+    {
+        "card_name": "Invocation of Revenge",
+        "number": 266,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "218"
+    },
+    {
+        "card_name": "Invocation of Calamity",
         "number": 260,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "219"
     },
     {
-        "card_name": "RH05 Generic",
+        "card_name": "Invocation of Dusk",
         "number": 261,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "220"
     },
     {
         "card_name": "UM01 Payoff",
-        "number": 227,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UM03 Payoff",
-        "number": 229,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UM05 Payoff",
-        "number": 231,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UM07 Payoff",
-        "number": 233,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UM09 Payoff",
-        "number": 235,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UM02 Enabler",
-        "number": 228,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UM04 Enabler",
         "number": 230,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "226"
     },
     {
-        "card_name": "UM06 Enabler",
-        "number": 232,
+        "card_name": "Invocation of Fugue",
+        "number": 263,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "217"
     },
     {
-        "card_name": "UM08 Enabler",
+        "card_name": "UM05 Payoff",
+        "number": 233,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "230"
+    },
+    {
+        "card_name": "UM07 Payoff",
+        "number": 235,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "232"
+    },
+    {
+        "card_name": "UM09 Payoff",
+        "number": 237,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "234"
+    },
+    {
+        "card_name": "UM02 Enabler",
+        "number": 231,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "227"
+    },
+    {
+        "card_name": "Ripple Spinner",
+        "number": 221,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "228"
+    },
+    {
+        "card_name": "UM06 Enabler",
         "number": 234,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "231"
     },
     {
-        "card_name": "UM10 Enabler",
+        "card_name": "UM08 Enabler",
         "number": 236,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "233"
+    },
+    {
+        "card_name": "UM10 Enabler",
+        "number": 238,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "235"
     },
     {
         "card_name": "CH01 Tempo Auras",
-        "number": 247,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CH02 Top of Library",
-        "number": 248,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CH03 Curses Aggro",
         "number": 249,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "206"
     },
     {
-        "card_name": "CH04 Lands in GY Aggro",
-        "number": 250,
+        "card_name": "UM04 Enabler",
+        "number": 232,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "229"
     },
     {
-        "card_name": "CH05 Abilities Midrange",
+        "card_name": "CH03 Curses Aggro",
         "number": 251,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "208"
+    },
+    {
+        "card_name": "CH04 Lands in GY Aggro",
+        "number": 252,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "209"
+    },
+    {
+        "card_name": "CH05 Abilities Midrange",
+        "number": 253,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "210"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CH02 Top of Library",
+        "number": 250,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "207"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
     },
     {
         "card_name": "er"
@@ -1869,99 +1909,139 @@
     },
     {
         "card_name": "RM06 Generic",
-        "number": 222,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RM09 Generic",
-        "number": 225,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RM07 Generic",
-        "number": 223,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RM10 Kiel",
-        "number": 226,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RM08 Endry, the Fallen",
         "number": 224,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "251"
     },
     {
-        "card_name": "RH06 Generic",
-        "number": 262,
+        "card_name": "RM09 Generic",
+        "number": 226,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "254"
     },
     {
-        "card_name": "RH09 Generic",
+        "card_name": "RM07 Generic",
+        "number": 225,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "252"
+    },
+    {
+        "card_name": "RM10 Kiel",
+        "number": 227,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "255"
+    },
+    {
+        "card_name": "Endry, the Fallen",
+        "number": 213,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "253"
+    },
+    {
+        "card_name": "Invocation of Pride",
         "number": 265,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "221"
     },
     {
-        "card_name": "RH07 Generic",
-        "number": 263,
+        "card_name": "Invocation of Fealty",
+        "number": 262,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "224"
     },
     {
-        "card_name": "RH10 Generic",
-        "number": 266,
+        "card_name": "Invocation of Scars",
+        "number": 267,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "222"
     },
     {
-        "card_name": "RH08 Generic",
+        "card_name": "Invocation of War",
+        "number": 268,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "225"
+    },
+    {
+        "card_name": "Invocation of Myth",
         "number": 264,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "223"
     },
     {
-        "card_name": "UM11 Payoff",
-        "number": 237,
+        "card_name": "Beckoning Gwyllion",
+        "number": 208,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "236"
     },
     {
         "card_name": "UM17 Payoff",
+        "number": 242,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "242"
+    },
+    {
+        "card_name": "Colfenor's Penance",
+        "number": 211,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "239"
+    },
+    {
+        "card_name": "UM19 Payoff",
+        "number": 244,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "244"
+    },
+    {
+        "card_name": "UM15 Payoff",
+        "number": 240,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "240"
+    },
+    {
+        "card_name": "Rite of Oblivion",
+        "number": 222,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "237"
+    },
+    {
+        "card_name": "UM18 Enabler",
         "number": 243,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "243"
     },
     {
         "card_name": "UM13 Payoff",
@@ -1969,158 +2049,118 @@
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "238"
     },
     {
-        "card_name": "UM19 Payoff",
+        "card_name": "Unstoppable Mimic",
         "number": 245,
-        "shape": "normal",
+        "shape": "saga",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "245"
     },
     {
-        "card_name": "UM15 Payoff",
+        "card_name": "UM16 Enabler",
         "number": 241,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UM12 Enabler \u2014 Rite of Oblivion",
-        "number": 238,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UM18 Enabler",
-        "number": 244,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UM14 Enabler",
-        "number": 240,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UM20 Enabler",
-        "number": 246,
-        "shape": "saga",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UM16 Enabler",
-        "number": 242,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
+        "position": "241"
     },
     {
         "card_name": "CH06 Sacrifice Midrange",
-        "number": 252,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CH09 Big Spells Control",
-        "number": 255,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CH07 Land Auras/Ramp",
-        "number": 253,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CH10 Counters Midrange",
-        "number": 256,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CH08 Saboteurs Tempo",
         "number": 254,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "211"
     },
     {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "MM01 Sygg, Heir to Morningtide",
-        "number": 206,
+        "card_name": "CH09 Big Spells Control",
+        "number": 256,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "214"
     },
     {
-        "card_name": "MM02 Ashling, the Destroyer",
+        "card_name": "CH07 Land Auras/Ramp",
+        "number": 255,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "212"
+    },
+    {
+        "card_name": "CH10 Counters Midrange",
+        "number": 257,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "215"
+    },
+    {
+        "card_name": "Inkfathom Selkie",
+        "number": 258,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "213"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Sygg, Heir to Morningtide",
+        "number": 229,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "257"
+    },
+    {
+        "card_name": "Ashling, the Destroyer",
         "number": 207,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "258"
     },
     {
-        "card_name": "MM03 Nibb and Gyik",
-        "number": 208,
+        "card_name": "MM04 Nibb and Gyik",
+        "number": 216,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "259"
     },
     {
-        "card_name": "MM04 Bulgo, Awakened Oak",
-        "number": 209,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "MM05 Warree Tarcha, Grand Augur",
+        "card_name": "Bulgo, Awakened Oak",
         "number": 210,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "260"
+    },
+    {
+        "card_name": "Warree Tarcha, Grand Augur",
+        "number": 247,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "261"
     },
     {
         "card_name": "er"
@@ -2138,44 +2178,44 @@
         "card_name": "er"
     },
     {
-        "card_name": "MM10 Bre, Arm of Vengeance",
+        "card_name": "Bre, Arm of Vengeance",
+        "number": 209,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "266"
+    },
+    {
+        "card_name": "Wort, Boggart Oracle",
+        "number": 248,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "264"
+    },
+    {
+        "card_name": "MM07 Rhys, the Redeemer",
+        "number": 217,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "262"
+    },
+    {
+        "card_name": "The Source of Mount Kulrath",
+        "number": 228,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "265"
+    },
+    {
+        "card_name": "Maralen, the Fair",
         "number": 215,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "MM08 Wort, Boggart Oracle",
-        "number": 213,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "MM06 Rhys",
-        "number": 211,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "MM09 The Source of Mount Kulrath",
-        "number": 214,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "MM07 Maralen, the Fair",
-        "number": 212,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
+        "position": "263"
     },
     {
         "card_name": "er"
@@ -2194,11 +2234,11 @@
     },
     {
         "card_name": "MM11 Shrine Commander",
-        "number": 216,
+        "number": 218,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "267"
     },
     {
         "card_name": "e"
@@ -2226,244 +2266,264 @@
     },
     "a->colorless",
     {
-        "card_name": "RA01",
-        "number": 282,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RA02 Cobbled Doll",
-        "number": 283,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RA03 Brigid's Wingbow",
-        "number": 284,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RA04 Crescent of Morningtide",
-        "number": 285,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RA05 The Reaper Tyrant",
-        "number": 286,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UA01 Lurebound Skulkin",
-        "number": 287,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UA02 Solemn Skulkin",
-        "number": 288,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UA03 Sunset Shepherd",
-        "number": 289,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UA04 Warcrawler",
-        "number": 290,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UA05 Skulkin Effigy",
-        "number": 291,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UA06 Mantle of the Horde",
-        "number": 292,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UA07 Tome",
-        "number": 293,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UA08 Reflecting Stone",
-        "number": 294,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UA09 Trap",
-        "number": 295,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UA10 Skulkin Cairn",
-        "number": 296,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CA01 Dreadscythe Scarecrow",
-        "number": 267,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CA02 Banedread Scarecrow",
-        "number": 268,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CA03 Talonbane Scarecrow",
-        "number": 269,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CA04 Scorchtalon Scarecrow",
-        "number": 270,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CA05 Scythescorch Scarecrow",
-        "number": 271,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CA06 Sickle Stitcher",
-        "number": 272,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CA07 Perilous Poppet",
+        "card_name": "Cobbled Doll",
         "number": 273,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "294"
     },
     {
-        "card_name": "CA08 Sunset Skulkin",
+        "card_name": "The Crescent of Morningtide",
         "number": 274,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "296"
     },
     {
-        "card_name": "CA09 Watcher in the Gloom",
-        "number": 275,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CA10 Skulkin Shrineguard",
-        "number": 276,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CA11 GW/WB/UR Lifestaff",
-        "number": 277,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CA12 Graven Altar",
-        "number": 278,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CA13 Prophetic Prism",
-        "number": 279,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CA14 Kunai",
-        "number": 280,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CA15 Gnarled Colossus",
+        "card_name": "RA01",
         "number": 281,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "293"
+    },
+    {
+        "card_name": "RA03 Brigid's Wingbow",
+        "number": 282,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "295"
+    },
+    {
+        "card_name": "The Reaper Tyrant",
+        "number": 283,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "298"
+    },
+    {
+        "card_name": "Skulkin Overseer",
+        "number": 290,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "297"
+    },
+    {
+        "card_name": "Lurebound Skulkin",
+        "number": 277,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "283"
+    },
+    {
+        "card_name": "Mantle of the Horde",
+        "number": 278,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "288"
+    },
+    {
+        "card_name": "Reflecting Stone",
+        "number": 284,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "290"
+    },
+    {
+        "card_name": "Skulkin Cairn",
+        "number": 288,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "292"
+    },
+    {
+        "card_name": "Skulkin Effigy",
+        "number": 289,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "287"
+    },
+    {
+        "card_name": "Solemn Skulkin",
+        "number": 292,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "284"
+    },
+    {
+        "card_name": "Sunset Shepherd",
+        "number": 293,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "285"
+    },
+    {
+        "card_name": "UA04 Warcrawler",
+        "number": 296,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "286"
+    },
+    {
+        "card_name": "UA07 Tome",
+        "number": 297,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "289"
+    },
+    {
+        "card_name": "UA09 Trap",
+        "number": 298,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "291"
+    },
+    {
+        "card_name": "Banedread Scarecrow",
+        "number": 269,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "269"
+    },
+    {
+        "card_name": "CA11 GW/WB/UR Lifestaff",
+        "number": 270,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "278"
+    },
+    {
+        "card_name": "CA12 Moonglove",
+        "number": 271,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "279"
+    },
+    {
+        "card_name": "CA14 Kunai",
+        "number": 272,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "281"
+    },
+    {
+        "card_name": "Dreadscythe Scarecrow",
+        "number": 275,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "268"
+    },
+    {
+        "card_name": "Gnarled Colossus",
+        "number": 276,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "282"
+    },
+    {
+        "card_name": "Perilous Poppet",
+        "number": 279,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "274"
+    },
+    {
+        "card_name": "Prophetic Prism",
+        "number": 280,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "280"
+    },
+    {
+        "card_name": "Scorchtalon Scarecrow",
+        "number": 285,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "271"
+    },
+    {
+        "card_name": "Scythescorch Scarecrow",
+        "number": 286,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "272"
+    },
+    {
+        "card_name": "Sickle Stitcher",
+        "number": 287,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "273"
+    },
+    {
+        "card_name": "Skulkin Shrineguard",
+        "number": 291,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "277"
+    },
+    {
+        "card_name": "Sunset Skulkin",
+        "number": 294,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "275"
+    },
+    {
+        "card_name": "Talonbane Scarecrow",
+        "number": 295,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "270"
+    },
+    {
+        "card_name": "Watcher in the Gloom",
+        "number": 299,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "276"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
     },
     {
         "card_name": "er"
@@ -2479,281 +2539,281 @@
     },
     "a->land",
     {
-        "card_name": "UL01 Niveous Path",
-        "number": 319,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UL02 Cerulean Path",
-        "number": 320,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UL03 Aphotic Path",
-        "number": 321,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UL04 Crimson Path",
-        "number": 322,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "UL05 Viridescent Path",
-        "number": 323,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "RL01 Mystic Gate",
-        "number": 308,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RL02 Sunken Ruins",
-        "number": 309,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RL03 Graven Cairns",
-        "number": 310,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RL04 Fire-Lit Thicket",
-        "number": 311,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RL05 Wooded Bastion",
-        "number": 312,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CL01 Tranquil Cove",
-        "number": 297,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CL02 Dismal Backwater",
-        "number": 298,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CL03 Bloodfell Caves",
-        "number": 299,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CL04 Rugged Highlands",
-        "number": 300,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CL05 Blossoming Sands",
-        "number": 301,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "RL06 Fetid Heath",
-        "number": 313,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RL09 Cascade Bluffs",
-        "number": 316,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RL07 Twilight Mire",
-        "number": 314,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RL10 Rugged Prairie",
-        "number": 317,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "RL08 Flooded Grove",
+        "card_name": "Niveous Path",
         "number": 315,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "309"
     },
     {
-        "card_name": "CL06 Scoured Barrens",
-        "number": 302,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CL09 Swiftwater Cliffs",
-        "number": 305,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CL07 Jungle Hollow",
-        "number": 303,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CL10 Wind-Scarred Crag",
-        "number": 306,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "CL08 Thornwood Falls",
+        "card_name": "Cerulean Path",
         "number": 304,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "310"
     },
     {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "ML01 The Great Aurora",
-        "number": 307,
+        "card_name": "Aphotic Path",
+        "number": 300,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "311"
     },
     {
-        "card_name": "RL11 Hideaway",
-        "number": 318,
+        "card_name": "Crimson Path",
+        "number": 306,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "312"
     },
     {
-        "card_name": "UL06 Shimmering Path",
+        "card_name": "Viridescent Path",
+        "number": 326,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "313"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Mystic Gate",
+        "number": 314,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "316"
+    },
+    {
+        "card_name": "Sunken Ruins",
+        "number": 321,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "317"
+    },
+    {
+        "card_name": "Graven Cairns",
+        "number": 311,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "318"
+    },
+    {
+        "card_name": "Fire-Lit Thicket",
+        "number": 309,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "319"
+    },
+    {
+        "card_name": "Wooded Bastion",
+        "number": 328,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "320"
+    },
+    {
+        "card_name": "Tranquil Cove",
         "number": 324,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "299"
     },
     {
-        "card_name": "UL07 Cornfield of Ruin",
+        "card_name": "Dismal Backwater",
+        "number": 307,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "300"
+    },
+    {
+        "card_name": "Bloodfell Caves",
+        "number": 301,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "301"
+    },
+    {
+        "card_name": "Rugged Highlands",
+        "number": 317,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "302"
+    },
+    {
+        "card_name": "Blossoming Sands",
+        "number": 302,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "303"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Fetid Heath",
+        "number": 308,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "321"
+    },
+    {
+        "card_name": "Cascade Bluffs",
+        "number": 303,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "324"
+    },
+    {
+        "card_name": "Twilight Mire",
         "number": 325,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "322"
+    },
+    {
+        "card_name": "Rugged Prairie",
+        "number": 318,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "325"
+    },
+    {
+        "card_name": "Flooded Grove",
+        "number": 310,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "323"
+    },
+    {
+        "card_name": "Scoured Barrens",
+        "number": 319,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "304"
+    },
+    {
+        "card_name": "Swiftwater Cliffs",
+        "number": 322,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "307"
+    },
+    {
+        "card_name": "Jungle Hollow",
+        "number": 313,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "305"
+    },
+    {
+        "card_name": "Wind-Scarred Crag",
+        "number": 327,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "308"
+    },
+    {
+        "card_name": "Thornwood Falls",
+        "number": 323,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "306"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "The Great Aurora",
+        "number": 312,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "327"
+    },
+    {
+        "card_name": "RL11 Hideaway",
+        "number": 316,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "326"
+    },
+    {
+        "card_name": "Cornfield of Ruin",
+        "number": 305,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "315"
+    },
+    {
+        "card_name": "Shimmering Path",
+        "number": 320,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "314"
     },
     {
         "card_name": "e"
@@ -2775,43 +2835,163 @@
     },
     {
         "card_name": "Plains",
-        "number": 326,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "Island",
-        "number": 327,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "Swamp",
-        "number": 328,
-        "shape": "normal",
-        "set": "BOG",
-        "rotated": false,
-        "position": ""
-    },
-    {
-        "card_name": "Mountain",
         "number": 329,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "328"
     },
     {
-        "card_name": "Forest",
+        "card_name": "Plains",
         "number": 330,
         "shape": "normal",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "329"
+    },
+    {
+        "card_name": "Plains",
+        "number": 331,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "330"
+    },
+    {
+        "card_name": "Plains",
+        "number": 332,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "331"
+    },
+    {
+        "card_name": "Island",
+        "number": 333,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "332"
+    },
+    {
+        "card_name": "Island",
+        "number": 334,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "333"
+    },
+    {
+        "card_name": "Island",
+        "number": 335,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "334"
+    },
+    {
+        "card_name": "Island",
+        "number": 336,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "335"
+    },
+    {
+        "card_name": "Swamp",
+        "number": 337,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "336"
+    },
+    {
+        "card_name": "Swamp",
+        "number": 338,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "337"
+    },
+    {
+        "card_name": "Swamp",
+        "number": 339,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "338"
+    },
+    {
+        "card_name": "Swamp",
+        "number": 340,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "339"
+    },
+    {
+        "card_name": "Mountain",
+        "number": 341,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "340"
+    },
+    {
+        "card_name": "Mountain",
+        "number": 342,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "341"
+    },
+    {
+        "card_name": "Mountain",
+        "number": 343,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "342"
+    },
+    {
+        "card_name": "Mountain",
+        "number": 344,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "343"
+    },
+    {
+        "card_name": "Forest",
+        "number": 345,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "344"
+    },
+    {
+        "card_name": "Forest",
+        "number": 346,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "345"
+    },
+    {
+        "card_name": "Forest",
+        "number": 347,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "346"
+    },
+    {
+        "card_name": "Forest",
+        "number": 348,
+        "shape": "normal",
+        "set": "BOG",
+        "rotated": false,
+        "position": "347"
     },
     {
         "card_name": "er"
@@ -2832,7 +3012,7 @@
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "371"
     },
     {
         "card_name": "Treasure",
@@ -2840,7 +3020,7 @@
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "369"
     },
     {
         "card_name": "Weapon",
@@ -2848,7 +3028,7 @@
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "370"
     },
     {
         "card_name": "Forest",
@@ -2856,7 +3036,7 @@
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "372"
     },
     {
         "card_name": "Avatar",
@@ -2864,23 +3044,23 @@
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "351"
     },
     {
-        "card_name": "Kithkin",
+        "card_name": "Kithkin Cleric",
         "number": 3,
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "349"
     },
     {
-        "card_name": "Mouse",
+        "card_name": "Kithkin Soldier",
         "number": 4,
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "348"
     },
     {
         "card_name": "Spirit",
@@ -2888,7 +3068,7 @@
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "350"
     },
     {
         "card_name": "Beast",
@@ -2896,23 +3076,23 @@
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "355"
     },
     {
-        "card_name": "Drake",
+        "card_name": "Bird",
         "number": 7,
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "353"
     },
     {
-        "card_name": "Elemental",
+        "card_name": "Drake",
         "number": 8,
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "356"
     },
     {
         "card_name": "Elemental",
@@ -2920,39 +3100,39 @@
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "352"
     },
     {
-        "card_name": "Faerie",
+        "card_name": "Elemental",
         "number": 10,
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "357"
     },
     {
-        "card_name": "Insect",
+        "card_name": "Rat",
         "number": 11,
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "358"
     },
     {
-        "card_name": "Rat",
+        "card_name": "Elemental",
         "number": 12,
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "362"
     },
     {
-        "card_name": "Elemental",
+        "card_name": "Goblin",
         "number": 13,
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "359"
     },
     {
         "card_name": "Goblin",
@@ -2960,31 +3140,31 @@
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "361"
     },
     {
-        "card_name": "Goblin",
+        "card_name": "Lizard",
         "number": 15,
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "360"
     },
     {
-        "card_name": "Lizard",
+        "card_name": "Scar",
         "number": 16,
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "363"
     },
     {
-        "card_name": "Scar",
+        "card_name": "Beast",
         "number": 17,
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "366"
     },
     {
         "card_name": "Beast",
@@ -2992,31 +3172,31 @@
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "367"
     },
     {
-        "card_name": "Beast",
+        "card_name": "Elf",
         "number": 19,
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "365"
     },
     {
-        "card_name": "Elf",
+        "card_name": "Snake",
         "number": 20,
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "364"
     },
     {
-        "card_name": "Snake",
+        "card_name": "Faerie",
         "number": 21,
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "354"
     },
     {
         "card_name": "Worm",
@@ -3024,7 +3204,7 @@
         "shape": "token",
         "set": "BOG",
         "rotated": false,
-        "position": ""
+        "position": "368"
     },
     {
         "card_name": "er"

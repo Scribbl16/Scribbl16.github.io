@@ -1,4 +1,918 @@
-﻿VERSION 3 CHANGELOG
+﻿VERSION 4 CHANGELOG
+====================
+
+CW04 Mistmeadow Mimic added.
+Kinscaer Shepherd added.
+Cautionary Merrow added.
+Hapless Apothecary added.
+Skulkin Grasp added.
+CW11 Alloway's Aid added.
+Harvest Ghoul added.
+Revelrous Mimic added.
+Mistmeadow Liege added.
+Cradle Swap added.
+Mistmeadow Deserter added.
+RW02 Death's Door added.
+RW03 Just Mimic added.
+Jack Chierdagh, Mistmeadow Hero added.
+RW07 Idyllic Potion added.
+Aspect of the Divinity added.
+Archer's Charm added.
+Ajani Greymane added.
+MW02 Evoke added.
+Glen Elendra Pouncer added.
+Timely Distraction added.
+Meanders Visionary added.
+Cautionary Faerie added.
+Pinprick Agent added.
+CU09 Glen Elendra Mimic added.
+CU12 Wryget's Shapewater added.
+Cipher Clique added.
+Faesnatcher Urchin added.
+UU04 Selkie Summoning added.
+Maralen's Messenger added.
+UU08 Embody added.
+Cayr Ulios Liege added.
+Clique Fracture added.
+Spell Pierce added.
+Wanderbrine Deserter added.
+UU15 Removal added.
+RU02 Oona's Epiphany added.
+RU03 Copy added.
+Iliona, the Free added.
+RU07 Spring Potion added.
+Glen Elendra Spy added.
+RU09 Purgatory Mimic added.
+RU10 Wryget added.
+Jace Beleaguered added.
+MU02 Evoke added.
+Korrigan Grounds added.
+Ashling's Catharsis added.
+Insatiable Oak added.
+Cautionary Boggart added.
+Scuzzback Pathfinder added.
+Creakwood Vultures added.
+Hollowborn Abomination added.
+Rapacious Ghastbark added.
+Gwyllion Gathering added.
+Kinship Pruner added.
+Insurrection of the Fae added.
+Auspicious Alliance added.
+Tattermunge Deserter added.
+The Mistmeadow Massacre added.
+Bitterbloom Attendant added.
+Veesa, the Fierce added.
+Illulia of Nighthearth added.
+RB07 Zombify Potion added.
+RB08 Plague Mimic added.
+RB09 Macabre Prowler added.
+RB10 Profane Commander added.
+RB11 Sisterhood's End added.
+Liliana Unveiled added.
+MB02 Evoke added.
+Retrace Giant Footsteps added.
+Cautionary Brute added.
+Kindled Raider added.
+Rain of Embers added.
+Consumed Ancient added.
+Bloodwort Bandit added.
+Sureshot Marauders added.
+Tattermunge Liege added.
+RR02 Cremator Mimic added.
+RR03 Incendiary Blah added.
+RR07 Wish Potion added.
+RR08 Skybreaker Spawn added.
+Vexing Rambler added.
+MR02 Evoke added.
+Chandra Maligned added.
+Safewright Watch added.
+Cautionary Oak added.
+Cayr Ulios Mimic added.
+Duskdale Matriarch added.
+Siphon Magic added.
+Wilt Leaf Deserter added.
+UG15 Woodfall Blah added.
+RG01 Intervention added.
+RG02 GU Bear Umbra added.
+RG04 RG Payoff added.
+RG08 Great Good added.
+Shifting Mimic added.
+First Safewright Gryffid added.
+MG02 Evoke added.
+Garruk Wildbreaker added.
+Inkfathom Selkie added.
+Invocation of Awe added.
+Invocation of Fugue added.
+Invocation of Revenge added.
+Invocation of Calamity added.
+Invocation of Dusk added.
+Invocation of Pride added.
+Invocation of Scars added.
+Invocation of Myth added.
+Invocation of Fealty added.
+Invocation of War added.
+Ripple Spinner added.
+Beckoning Gwyllion added.
+Rite of Oblivion added.
+Colfenor's Penance added.
+Unstoppable Mimic added.
+Donal Alloway, Kinscaer Cenn added.
+Oona's Ultimatum added.
+Valleymaking added.
+First Vigilant Eidren added.
+Endry, the Fallen added.
+Oona, the False added.
+Sygg, Heir to Morningtide added.
+Ashling, the Destroyer added.
+MM04 Nibb and Gyik added.
+Bulgo, Awakened Oak added.
+Warree Tarcha, Grand Augur added.
+MM07 Rhys, the Redeemer added.
+Maralen, the Fair added.
+Wort, Boggart Oracle added.
+The Source of Mount Kulrath added.
+Bre, Arm of Vengeance added.
+Dreadscythe Scarecrow added.
+Banedread Scarecrow added.
+Talonbane Scarecrow added.
+Scorchtalon Scarecrow added.
+Scythescorch Scarecrow added.
+Sickle Stitcher added.
+Perilous Poppet added.
+Sunset Skulkin added.
+Watcher in the Gloom added.
+Skulkin Shrineguard added.
+CA12 Moonglove added.
+Prophetic Prism added.
+Gnarled Colossus added.
+Lurebound Skulkin added.
+Solemn Skulkin added.
+Sunset Shepherd added.
+Skulkin Effigy added.
+Mantle of the Horde added.
+Reflecting Stone added.
+Skulkin Cairn added.
+Cobbled Doll added.
+The Crescent of Morningtide added.
+Skulkin Overseer added.
+The Reaper Tyrant added.
+Tranquil Cove added.
+Dismal Backwater added.
+Bloodfell Caves added.
+Rugged Highlands added.
+Blossoming Sands added.
+Scoured Barrens added.
+Jungle Hollow added.
+Thornwood Falls added.
+Swiftwater Cliffs added.
+Wind-Scarred Crag added.
+Niveous Path added.
+Cerulean Path added.
+Aphotic Path added.
+Crimson Path added.
+Viridescent Path added.
+Shimmering Path added.
+Cornfield of Ruin added.
+Mystic Gate added.
+Sunken Ruins added.
+Graven Cairns added.
+Fire-Lit Thicket added.
+Wooded Bastion added.
+Fetid Heath added.
+Twilight Mire added.
+Flooded Grove added.
+Cascade Bluffs added.
+Rugged Prairie added.
+The Great Aurora added.
+Kithkin Soldier added.
+Kithkin Cleric added.
+Bird added.
+
+CW04 WB/RW Saga Cycle removed.
+CW06 RW/GW Reap Counter removed.
+CW07 WW Lifelink Beater removed.
+CW08 Fodder removed.
+CW10 Aura Removal removed.
+CW11 WU Aura Trick removed.
+UW03 WB Payoff Reap removed.
+UW06 RW Enabler Saga removed.
+UW09 WW Payoff removed.
+UW10 WW Crib Swap removed.
+UW13 Self-Scar Cycle removed.
+RW02 WB Reap removed.
+RW03 RW Saga removed.
+RW05 Jack Chierdagh, Mistmeadow Hero removed.
+RW07 Potion Cycle removed.
+RW08 Embody Divinity removed.
+RW10 Archer's Charm removed.
+MW01 Ajani, Greymane removed.
+MW02 Death's Door removed.
+CU02 UB/GU Reap removed.
+CU04 UR/GU Swarm removed.
+CU05 UB/UR Spell Dork removed.
+CU07 UU removed.
+CU08 Fodder removed.
+CU09 Saga Cycle removed.
+CU12 WU Ghostly Aura removed.
+CU13 Big Cycling Creature removed.
+UU03 UR Payoff removed.
+UU04 UR Enabler removed.
+UU06 GU Enabler removed.
+UU08 WU Enabler Embody removed.
+UU09 UU Payoff removed.
+UU10 UU Counter removed.
+UU11 Spell Pierce removed.
+UU13 Self-Scar Cycle removed.
+UU15 Generic Morph Potion removed.
+RU02 UR removed.
+RU03 GU removed.
+RU05 Iliona, the Free removed.
+RU07 Mind Potion removed.
+RU08 Glen Elendra Spy removed.
+RU09 Saga Creature removed.
+RU10 removed.
+MU01 Jace removed.
+MU02 removed.
+CB01 BR/BG Aura removed.
+CB03 BR Ashling's Catharsis removed.
+CB04 BG/WB Small Embody removed.
+CB07 BB removed.
+CB08 Fodder removed.
+CB11 Reap Vulture removed.
+CB13 Big Cycling Creature removed.
+UB03 BG Payoff removed.
+UB06 WB Enabler removed.
+UB07 UB Payoff removed.
+UB08 UB Enabler removed.
+UB10 BB Draw removed.
+UB13 Self-Scar Cycle removed.
+RB01 BR Scar 1 removed.
+RB02 BG Embody 1 removed.
+RB04 Veesa, the Fierce removed.
+RB05 Illulia of Nighthearth removed.
+RB07 Wave of Decay removed.
+RB08 Saga Creature removed.
+RB09 Embody 2 removed.
+RB10 Scar 2 removed.
+MB01 Liliana removed.
+MB02 Boghex Grudge removed.
+CR05 Retrace Giant Footsteps removed.
+CR07 RR removed.
+CR08 Fodder removed.
+CR09 Small Sweeper removed.
+CR11 RG Embody removed.
+UR02 RG Enabler removed.
+UR07 BR Payoff removed.
+UR09 RR Payoff removed.
+RR02 RW Saga removed.
+RR03 UR Spell removed.
+RR07 Potion Cycle removed.
+RR08 Embody Phoenix removed.
+RR10 Vexing Rambler removed.
+MR01 Chandra removed.
+MR02 removed.
+CG03 RG Cantrip removed.
+CG07 GG removed.
+CG09 Saga Cycle removed.
+CG13 Big Cycling Creature removed.
+UG12 Simplify removed.
+UG13 Self-Scar Cycle removed.
+UG15 Generic Embody removed.
+RG01 GW Reap removed.
+RG02 GU removed.
+RG04 RG Flora Shaman removed.
+RG08 Bear Umbra removed.
+RG09 Saga Creature removed.
+RG10 removed.
+MG01 Garruk, Nightspeaker removed.
+MG02 removed.
+CH08 Saboteurs Tempo removed.
+RH01 Generic removed.
+RH02 Generic removed.
+RH03 Generic removed.
+RH04 Generic removed.
+RH05 Generic removed.
+RH06 Generic removed.
+RH07 Generic removed.
+RH08 Generic removed.
+RH09 Generic removed.
+RH10 Generic removed.
+UM03 Payoff removed.
+UM11 Payoff removed.
+UM12 Enabler — Rite of Oblivion removed.
+UM14 Enabler removed.
+UM20 Enabler removed.
+RM01 Donal Alloway removed.
+RM02 Oona, the False removed.
+RM04 Valleymaking removed.
+RM05 First Vigilant Eidren removed.
+RM08 Endry, the Fallen removed.
+MM01 Sygg, Heir to Morningtide removed.
+MM02 Ashling, the Destroyer removed.
+MM03 Nibb and Gyik removed.
+MM04 Bulgo, Awakened Oak removed.
+MM05 Warree Tarcha, Grand Augur removed.
+MM06 Rhys removed.
+MM07 Maralen, the Fair removed.
+MM08 Wort, Boggart Oracle removed.
+MM09 The Source of Mount Kulrath removed.
+MM10 Bre, Arm of Vengeance removed.
+CA01 Dreadscythe Scarecrow removed.
+CA02 Banedread Scarecrow removed.
+CA03 Talonbane Scarecrow removed.
+CA04 Scorchtalon Scarecrow removed.
+CA05 Scythescorch Scarecrow removed.
+CA06 Sickle Stitcher removed.
+CA07 Perilous Poppet removed.
+CA08 Sunset Skulkin removed.
+CA09 Watcher in the Gloom removed.
+CA10 Skulkin Shrineguard removed.
+CA12 Graven Altar removed.
+CA13 Prophetic Prism removed.
+CA15 Gnarled Colossus removed.
+UA01 Lurebound Skulkin removed.
+UA02 Solemn Skulkin removed.
+UA03 Sunset Shepherd removed.
+UA05 Skulkin Effigy removed.
+UA06 Mantle of the Horde removed.
+UA08 Reflecting Stone removed.
+UA10 Skulkin Cairn removed.
+RA02 Cobbled Doll removed.
+RA04 Crescent of Morningtide removed.
+RA05 The Reaper Tyrant removed.
+CL01 Tranquil Cove removed.
+CL02 Dismal Backwater removed.
+CL03 Bloodfell Caves removed.
+CL04 Rugged Highlands removed.
+CL05 Blossoming Sands removed.
+CL06 Scoured Barrens removed.
+CL07 Jungle Hollow removed.
+CL08 Thornwood Falls removed.
+CL09 Swiftwater Cliffs removed.
+CL10 Wind-Scarred Crag removed.
+UL01 Niveous Path removed.
+UL02 Cerulean Path removed.
+UL03 Aphotic Path removed.
+UL04 Crimson Path removed.
+UL05 Viridescent Path removed.
+UL06 Shimmering Path removed.
+UL07 Cornfield of Ruin removed.
+RL01 Mystic Gate removed.
+RL02 Sunken Ruins removed.
+RL03 Graven Cairns removed.
+RL04 Fire-Lit Thicket removed.
+RL05 Wooded Bastion removed.
+RL06 Fetid Heath removed.
+RL07 Twilight Mire removed.
+RL08 Flooded Grove removed.
+RL09 Cascade Bluffs removed.
+RL10 Rugged Prairie removed.
+ML01 The Great Aurora removed.
+Kithkin removed.
+Mouse removed.
+Insect removed.
+
+CW01 WU/WB Embody Small
+type: Creature — Elemental => Creature — Spirit
+
+CW02 WU/RW Revival Aura
+
+CW03 WU/GW Embody Medium
+
+CW05 WB/GW Crats Reap
+
+CW09 Smite Potion
+rules_text: Concoct {1} [i](Pay this cost and sacrifice a creature for each mode chosen beyond the first.)[/i]
+Choose one or both —
+• Target creature gets +3/+3 until end of turn.
+• Smite Potion deals 3 damage to target attacking or blocking creature. => Concoct {2}{W} [i](Pay this cost and sacrifice a creature for each mode chosen beyond the first.)[/i]
+Choose one or both —
+• Target creature gets +3/+3 until end of turn.
+• Smite Potion deals 3 damage to target attacking or blocking creature.
+
+CW12 Big Saga Creature
+rules_text:  => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)[/i]
+I, II, III, IV — Put a +1/+1 counter on up to one other target creature. That creature gains vigilance until end of turn.
+---
+Vigilance
+special_text:  => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)[/i]
+I, II, III, IV — Put a +1/+1 counter on up to one other target creature. That creature gains vigilance until end of turn.
+---
+Vigilance
+
+CW13 Big Cycling Creature
+
+CW14 Misc Noncreature
+
+UW01 WU Payoff
+
+UW02 WU Enabler Aura
+rules_text: Enchant creature
+Enchanted creature gets +2/+0 and has vigilance.
+When WU Enabler Aura is put into a graveyard from the battlefield, create a 1/1 white Mouse creature token with lifelink. => Enchant creature
+Enchanted creature gets +2/+0 and has vigilance.
+When WU Enabler Aura is put into a graveyard from the battlefield, create a 1/1 white Kithkin Cleric creature token with lifelink.
+
+UW04 WB Enabler Embody
+type: Creature => Creature — Spirit Cleric
+cost: {2}{W} => {1}{W}
+rules_text: Whenever WB Enabler Embody attacks, create a 1/1 white Mouse creature token with lifelink.
+Embody [i](When this dies, it becomes an Aura with enchant land, giving “{2}{W}: This land becomes a copy of embodying creature until end of turn. It's still a land and loses embody.”)[/i] => Whenever WB Enabler Embody attacks, create a 1/1 white Kithkin Cleric creature token with lifelink that's tapped and attacking. Sacrifice it at end of combat.
+Embody [i](When this dies, it becomes an Aura with enchant land, giving “{1}{W}: This land becomes a copy of embodying creature until end of turn. It's still a land and loses embody.”)[/i]
+pt: 2/3 => 1/2
+
+UW05 RW Payoff
+
+UW07 GW Payoff
+rules_text: At the beginning of your end step, if you activated a nonmana ability this turn, create a 1/1 white Kithkin creature token.
+Tap three untapped creatures you control: GW Payoff gets +3/+0 and gains flying until end of turn. => At the beginning of your end step, if you activated a nonmana ability this turn, create a 1/1 white Kithkin Soldier creature token.
+Tap three untapped creatures you control: GW Payoff gets +3/+0 and gains flying until end of turn.
+
+UW08 GW Enabler
+type: Creature => Creature — Treefolk
+
+UW11 Flicker Reap
+
+UW12 Meek Potion
+
+UW14 Shrine
+
+UW15 Generic Kelpie
+type: Creature — Beast => Sorcery
+cost: {1}{W} => {2}{W}
+rules_text: When Generic Kelpie dies, draw a card.
+{1}{W}, Sacrifice Generic Kelpie: Put a +1/+1 counter on each creature you control. Activate only as a sorcery. => Target player draws a card, gains 1 life, creates a 1/1 white Kithkin Soldier creature token, and puts a +1/+1 counter on a creature they control.
+pt: 1/1 => 
+
+RW01 WU Evershriek
+rules_text: Flying
+WU Evershriek gets +1/+1 for each Aura you control attached to it.
+{X}{W}: Return WU Evershriek from your graveyard to the battlefield. You may put an Aura card with mana value X or less from your hand onto the battlefield attached to it. If you don't, exile WU Evershriek. Activate only as a sorcery. => Flying
+WU Evershriek gets +1/+1 for each Aura you control attached to it.
+{X}{W}{W}: Return WU Evershriek from your graveyard to the battlefield. You may put an Aura card with mana value X or less from your hand onto the battlefield attached to it. If you don't, exile WU Evershriek. Activate only as a sorcery.
+
+RW04 Brigid
+rules_text: When Brigid enters, search your library for an Equipment card, reveal it, put it into your hand, then shuffle.
+{T}: Create a 1/1 white Kithkin creature token. You may put an Equipment card from your hand onto the battlefield attached to that creature. Activate only as a sorcery. => When Brigid enters, search your library for an Equipment card, reveal it, put it into your hand, then shuffle.
+{T}: You may put an Equipment card from your hand onto the battlefield. If you do, untap Brigid and attach it to her. Activate only once each turn as a sorcery.
+
+RW06 Plainscycler
+
+RW09 Sweeper
+
+CU01 UR Polymorph
+
+CU03 WU Big Embody
+
+CU06 GU/WU Small Embody
+type: Creature — Elemental => Creature — Treefolk
+
+CU10 Quench Potion
+
+CU11 Ice Potion
+
+CU14 WU Sea Legs Aura
+
+UU01 UB Payoff
+type: Creature — Sphinx => Creature — Faerie Rogue
+rules_text: Flying
+Whenever UB Payoff deals combat damage to a player, choose a card name, then surveil 1. If you surveilled a card with the chosen name, you may return it from your graveyard to your hand. => Flying
+Whenever UB Payoff deals combat damage to a player, choose a card name, then surveil 1. You may return that card from your graveyard to your hand if it has the chosen name.
+
+UU02 UB Enabler
+
+UU05 Loathsome Mimic
+rules_text:  => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Target player mills four cards.
+II — Return target sorcery card from your graveyard to your hand.
+III — Return target instant card from your graveyard to your hand.
+---
+
+special_text:  => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Target player mills four cards.
+II — Return target sorcery card from your graveyard to your hand.
+III — Return target instant card from your graveyard to your hand.
+---
+
+
+UU07 WU Payoff Curiosity
+rules_text: Enchant creature
+Enchanted creature can't be blocked if WU Payoff Curiosity entered this turn.
+Whenever a creature you control deals combat damage to a player, draw a card if an Aura you control is attached to it. => Enchant creature
+Whenever a creature you control deals combat damage to a player, draw a card if an Aura you control is attached to it.
+
+UU12 Mirror Potion
+
+UU14 Shrine
+
+RU01 UB Diviner
+type: Creature => Creature — Faerie
+cost: {1}{U} => {2}{U}
+rules_text: When UB Diviner enters, surveil 2.
+{X}, {T}: Exile the top card of your library. If its mana value is X, you may cast it without paying its mana cost. => Flying, vigilance
+When UB Diviner enters, surveil 2.
+{X}, {T}: Exile the top card of your library. If its mana value is X, you may play that card until end of turn without paying its mana cost.
+pt: 1/3 => 2/3
+
+RU04 Glamerveil
+
+RU06 Islandcycler
+
+CB02 BR/WB
+type: Creature — Elemental => Creature — Elemental Warrior
+
+CB05 BG/UB Big Embody
+
+CB06 BG Ramp
+rules_text: Enchant land you control
+When BG Ramp enters, create a 1/1 black Rat creature token with menace.
+Enchanted land has “{T}, Sacrifice a creature: Add {B}{B}.” => Enchant land you control
+When BG Ramp enters, create a 1/1 green Elf creature token.
+Enchanted land has “{T}, Sacrifice a creature: Add {B}{B}.”
+
+CB09 Edict Potion
+
+CB10 Saga Cycle
+rules_text:  => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Create a 1/1 black Rat creature token with menace.
+II — Search your library for a basic Swamp card, reveal it, put it into your hand, then shuffle.
+III — Each opponent discards a card.
+---
+
+special_text:  => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Create a 1/1 black Rat creature token with menace.
+II — Search your library for a basic Swamp card, reveal it, put it into your hand, then shuffle.
+III — Each opponent discards a card.
+---
+
+
+CB12 Dead Weight
+
+CB14 Big Removal
+
+UB01 BR Payoff
+type: Creature => Creature — Elemental Warrior
+
+UB02 BR Enabler Scar
+
+UB04 BG Enabler Embody
+type: Creature => Creature — Elemental
+
+UB05 WB Payoff
+
+UB09 BB Payoff
+
+UB11 Meteor Potion
+
+UB12 Weirding Mimic
+rules_text:  => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Each player sacrifices a creature.
+II, III — Create a 1/1 red Goblin creature token.
+---
+
+special_text:  => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Each player sacrifices a creature.
+II, III — Create a 1/1 red Goblin creature token.
+---
+
+
+UB14 Shrine
+
+UB15 Generic
+type: Creature => Creature — Elemental
+
+RB03 WB Reap
+type:  => Sorcery
+cost:  => {1}{B}{B}
+rules_text: Reap — {X}: ? [i](Activate only once each turn as a sorcery. It costs {0} if a creature you controlled died this turn.)[/i] => Exile target creature or planeswalker. You may pay life equal to its mana value. If you do, create a token that's a copy of it. It gains haste. Exile it at the beginning of the next end step.
+
+RB06 Swampcycler
+
+CR01 RG/RW Saga Cycle
+rules_text:  => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Create a 1/1 red Lizard creature token with haste.
+II — Search your library for a basic Mountain card, reveal it, put it into your hand, then shuffle.
+III — You may sacrifice a land. If you do, draw a card.
+special_text:  => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Create a 1/1 red Lizard creature token with haste.
+II — Search your library for a basic Mountain card, reveal it, put it into your hand, then shuffle.
+III — You may sacrifice a land. If you do, draw a card.
+
+CR02 UR Gold Potion
+
+CR03 RG/BR Small Embody
+type: Creature => Creature — Elemental
+
+CR04 RW/UR
+
+CR06 UR/BR Fire Potion
+
+CR10 Ramp
+
+CR12 RW Saga
+rules_text:  => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)[/i]
+I, II, III, IV — Target creature can't block this turn.
+---
+Haste
+special_text:  => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)[/i]
+I, II, III, IV — Target creature can't block this turn.
+---
+Haste
+
+CR13 Big Cycling Creature
+
+CR14 Big Removal
+rules_text: Big Removal deals 5 damage to target creature or planeswalker. If that permanent would die this turn, exile it instead.
+Target player creates two 1/1 red Lizard creature tokens with haste. => Big Removal deals 6 damage to target creature or planeswalker. If that permanent would die this turn, exile it instead.
+Target player creates two 1/1 red Lizard creature tokens with haste.
+
+UR01 RG Payoff
+
+UR03 RW Payoff
+
+UR04 RW Enabler Saga
+rules_text:  => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Exile the top card of your library. You may play that card until the end of your next turn.
+II, III — When you next cast a creature spell this turn, it enters with an additional +1/+1 counter on it.
+---
+
+special_text:  => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Exile the top card of your library. You may play that card until the end of your next turn.
+II, III — When you next cast a creature spell this turn, it enters with an additional +1/+1 counter on it.
+---
+
+
+UR05 UR Payoff Fodder
+
+UR06 UR Enabler Recall Potion
+
+UR08 BR Enabler Scar
+
+UR10 RR Slash
+
+UR11 Impulse Reap
+type: Creature — Faerie Wizard => Creature — Elemental Warrior
+
+UR12 Blaze
+
+UR13 Self-Scar Cycle
+
+UR14 Shrine
+
+UR15 Generic Embody
+type: Creature => Creature — Treefolk
+
+RR01 RG Rosheen
+
+RR04 BR Scar Dragon
+
+RR05 RR Auntie Grub
+
+RR06 Mountaincycler
+
+RR09 Browblight
+
+CG01 RG Beater
+type: Creature => Creature — Elf Warrior
+rules_text: When RG Beater enters or dies, surveil 1. [i](Look at the top card of your library. You may put it into your graveyard.)[/i] => Trample
+When RG Beater enters or dies, surveil 1. [i](Look at the top card of your library. You may put it into your graveyard.)[/i]
+
+CG02 GW/BG Reap
+
+CG04 GU/BG Big Embody
+type: Creature => Creature — Elemental
+
+CG05 GU/RG Medium Embody
+type: Creature => Creature — Treefolk
+
+CG06 BG/RG Animate Land
+
+CG08 Fodder
+
+CG10 Trick
+
+CG11 BG Ramp
+
+CG12 Fighter
+
+CG14 Fight Aura
+
+UG01 GW Payoff
+cost: {3}{G}{G} => {4}{G}
+
+UG02 GW Enabler Reap
+
+UG03 GU Payoff
+
+UG04 GU Enabler
+rules_text:  => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Create a 1/1 Type Color creature token.
+II, III, IV — Another target creature you control gets +1/+0 and gains indestructible until end of turn.
+---
+
+special_text:  => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]
+I — Create a 1/1 Type Color creature token.
+II, III, IV — Another target creature you control gets +1/+0 and gains indestructible until end of turn.
+---
+
+
+UG05 BG Payoff
+type: Creature => Creature — Treefolk
+
+UG06 BG Enabler Embody
+type: Creature => Creature — Elemental
+
+UG07 RG Payoff
+rules_text: Whenever RG Payoff attacks, surveil 1. You may return a permanent card surveilled this way from your graveyard to your hand if its mana value is less than or equal to the number of land cards in your graveyard. [i](To surveil 1, look at the top card of your library. You may put it into your graveyard.)[/i] => Whenever RG Payoff attacks, surveil 1. You may return that card from your graveyard to your hand if its mana value is less than or equal to the number of land cards in your graveyard. [i](To surveil 1, look at the top card of your library. You may put it into your graveyard.)[/i]
+
+UG08 RG Enabler
+
+UG09 GG Payoff
+
+UG10 GG Bite
+type: Instant => Sorcery
+rules_text: Target creature you control gains indestructible until end of turn. It deals damage equal to its power to up to one other target creature or planeswalker. => Target creature you control gets +2/+2 until end of turn. It fights up to one other target creature.
+
+UG11 Hunter's Potion
+
+UG14 Shrine
+
+RG03 BG Embody
+type: Creature => Creature — Giant Shaman
+cost:  => {5}{G}{G}
+rules_text: Embody [i](When this dies, it becomes an Aura with enchant land, giving “: This land becomes a copy of embodying creature until end of turn. It's still a land and loses embody.”)[/i] => Trample
+Whenever BG Embody attacks, draw a card. You may put a creature card from your hand onto the battlefield tapped and attacking.
+Embody [i](When this dies, it becomes an Aura with enchant land, giving “{5}{G}{G}: This land becomes a copy of embodying creature until end of turn. It's still a land and loses embody.”)[/i]
+pt:  => 7/7
+
+RG05 Sapling, Colfenor's Weapon
+
+RG06 Forestcycler
+
+RG07 Summoning Potion
+rules_text: Concoct {G} [i](Pay this cost and sacrifice a creature for each mode chosen beyond the first.)[/i]
+Choose one or more. You may choose the same mode more than once.
+• Search your library for a creature card, reveal it, put it into your hand, then shuffle.
+• Put a creature card from your hand with mana value equal to or less than the number of lands you control onto the battlefield. => Concoct {G} [i](Pay this cost and sacrifice a creature for each mode chosen beyond the first.)[/i]
+Choose one or more. You may choose the same mode more than once.
+• Search your library for a creature card, reveal it, put it into your hand, then shuffle.
+• Destroy target noncreature, nonland permanent.
+
+CH01 Tempo Auras
+
+CH02 Top of Library
+type: Creature => Creature — Faerie
+
+CH03 Curses Aggro
+
+CH04 Lands in GY Aggro
+type: Creature => Creature — Noggle Warrior
+
+CH05 Abilities Midrange
+
+CH06 Sacrifice Midrange
+
+CH07 Land Auras/Ramp
+
+CH09 Big Spells Control
+
+CH10 Counters Midrange
+
+UM01 Payoff
+type: Creature => Creature — Treefolk
+rules_text: Whenever a creature you control dies, for each Aura you control attached to it, create a 1/1 white Spirit creature token with flying.
+Embody [i](When this dies, it becomes an Aura with enchant land, giving “{1}{W}{U}: This land becomes a copy of embodying creature until end of turn. It's still a land and loses embody.”)[/i] => Whenever a creature you control dies, for each Aura you control attached to it, create a 1/1 blue Bird creature token with flying.
+Embody [i](When this dies, it becomes an Aura with enchant land, giving “{1}{W}{U}: This land becomes a copy of embodying creature until end of turn. It's still a land and loses embody.”)[/i]
+
+UM02 Enabler
+
+UM04 Enabler
+
+UM05 Payoff
+
+UM06 Enabler
+
+UM07 Payoff
+type: Creature => Creature — Elemental
+
+UM08 Enabler
+
+UM09 Payoff
+
+UM10 Enabler
+
+UM13 Payoff
+type: Creature => Creature — Treefolk
+
+UM15 Payoff
+
+UM16 Enabler
+
+UM17 Payoff
+type: Creature => Creature — Elemental Dragon
+
+UM18 Enabler
+
+UM19 Payoff
+
+RM03 Generic
+type:  => Creature — Elemental Shaman
+rules_text:  => Players can't gain life.
+Whenever a player casts a spell with mana value 3 or less, scar that player. [i](Create a red Curse token attached to them. It deals 1 damage to them on their end step, then they may pay {1} to destroy it.)[/i]
+pt:  => 1/3
+
+RM06 Generic
+type:  => Creature
+cost: {W}{B} => {3}{W}{B}
+rules_text:  => Generic enters with two +1/+1 counters on it.
+When Generic dies, create a 1/1 Color Type creature token for each +1/+1 counter on it.
+Reap — {W}{B}: Double the number of +1/+1 counters on this creature. [i](Activate only once each turn as a sorcery. It costs {0} if a creature you controlled died this turn.)[/i]
+pt:  => 0/0
+
+RM07 Generic
+type:  => Sorcery
+rules_text:  => Target player discards a card and loses 1 life. When they do, return target card that shares no card types with the discarded card from your graveyard to your hand.
+Exile Generic.
+
+RM09 Generic
+type:  => Sorcery
+cost: {U}{R} => {2}{U}{R}
+rules_text:  => Gain control of up to four target nonland permanents with total mana value 4 or less. They gain haste. Return them to their owners' hands at the beginning of the next end step.
+
+RM10 Kiel
+cost: {R}{W} => {3}{R}{W}
+rules_text:  => This spell costs {3} less to cast if an opponent controls at least three more creatures than you.
+Flash
+Once each turn, if another creature you own would die, you may return that creature to your hand instead of putting it into your graveyard.
+pt:  => 5/5
+
+MM11 Shrine Commander
+
+CA11 GW/WB/UR Lifestaff
+
+CA14 Kunai
+
+UA04 Warcrawler
+
+UA07 Tome
+
+UA09 Trap
+
+RA01
+
+RA03 Brigid's Wingbow
+cost:  => {3}
+rules_text: Equipped creature has flying. => Equipped creature gets +2/+2 and has flying and “Whenever this creature deals combat damage to a player, draw a card.”
+Equip {0}. This ability costs {1} more to activate for each card in your hand.
+
+RL11 Hideaway
+
+Spirit
+
+Avatar
+
+Elemental
+
+Faerie
+
+Beast
+
+Drake
+
+Elemental
+
+Rat
+
+Goblin
+
+Lizard
+
+Goblin
+
+Elemental
+
+Scar
+
+Snake
+
+Elf
+
+Beast
+
+Beast
+
+Worm
+
+Treasure
+
+Weapon
+
+Shapeshifter
+
+Forest
+
+
+VERSION 3 CHANGELOG
 ====================
 
 No changes.
